@@ -24,7 +24,6 @@ title: Yujun/Katherine Chen's CV
 `2026-`
 __Texas A&M University, Doctor of Philosophy in Visual Computing and Interactive Media__
 
-> GPA 3.79/4 Instructor of Record
 
 `2024-2026`
 __Arizona State University, Master of Science in Media Arts and Sciences__
@@ -235,14 +234,23 @@ __Xiamen Television Station__ News Director
 > Delivered news content from ideation to broadcast, ensuring cohesive storytelling and high-quality production.
 
 ## Technical Skills
-* __Audio & Sound Design__<br />Audition; Pro Tools
-* __Visual Programming__<br />Max/MSP/Jitter<br />TouchDesigner
-* __Graphics Programming__<br />p5.js; GLSL; OpenGL
-* __Programming Language__<br />Python; C++; Java; JavaScript; Swift; GDScript
-* __3D & Real-Time Engines__<br />C4D; Blender<br />Unreal Engine;Unity;Godot Engine
-* __Web Design__<br />CSS; HTML
-* __Video Editing & VFX__<br />Premiere;Final Cut Pro<br />DaVinci Resolve;<br />After Effects
-* __Design Tool__<br>Photoshop; Procreate;<br /> Illustrator;InDesign;<br />Spline; Mental Canvas
+
+<style>
+  ul li {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin-bottom: 10px;
+  }
+</style>
+
+- **Audio & Sound Design**<br>Audition, Pro Tools
+- **Visual Programming**<br>Max/MSP/Jitter, TouchDesigner
+- **Graphics Programming**<br>p5.js, GLSL, OpenGL
+- **Programming Languages**<br>Python, C++, Java, JavaScript, Swift, GDScript
+- **3D & Real-Time Engines**<br>C4D, Blender, Unreal Engine, Unity, Godot Engine
+- **Web Design**<br>CSS, HTML
+- **Video Editing & VFX**<br>Premiere, Final Cut Pro, DaVinci Resolve, After Effects
+- **Design Tools**<br>Photoshop, Procreate, Illustrator, InDesign, Spline, Mental Canvas
 
 
 ## Language
