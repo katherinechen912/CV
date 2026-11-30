@@ -235,23 +235,16 @@ __Xiamen Television Station__ News Director
 
 ## Technical Skills
 
-<style>
-  ul li {
-    break-inside: avoid;
-    page-break-inside: avoid;
-    margin-bottom: 10px;
-  }
-</style>
-
-- **Audio & Sound Design**<br>Audition, Pro Tools
-- **Visual Programming**<br>Max/MSP/Jitter, TouchDesigner
-- **Graphics Programming**<br>p5.js, GLSL, OpenGL
-- **Programming Languages**<br>Python, C++, Java, JavaScript, Swift, GDScript
-- **3D & Real-Time Engines**<br>C4D, Blender, Unreal Engine, Unity, Godot Engine
-- **Web Design**<br>CSS, HTML
-- **Video Editing & VFX**<br>Premiere, Final Cut Pro, DaVinci Resolve, After Effects
-- **Design Tools**<br>Photoshop, Procreate, Illustrator, InDesign, Spline, Mental Canvas
-
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px 32px; line-height: 1.5;">
+  <div><strong>Programming Languages</strong><br>Python, C++, Java, JavaScript, Swift, GDScript</div>
+  <div><strong>3D & Real-Time Engines</strong><br>Unreal Engine, Unity, Godot Engine, Blender, C4D</div>
+  <div><strong>Graphics Programming</strong><br>OpenGL, GLSL, p5.js</div>
+  <div><strong>Visual Programming</strong><br>TouchDesigner, Max/MSP/Jitter</div>
+  <div><strong>Video Editing & VFX</strong><br>Premiere, Final Cut Pro, DaVinci Resolve, After Effects</div>
+  <div><strong>Design Tools</strong><br>Photoshop, Illustrator, InDesign, Procreate, Spline, Mental Canvas</div>
+  <div><strong>Audio & Sound Design</strong><br>Audition, Pro Tools</div>
+  <div><strong>Web Design</strong><br>HTML, CSS</div>
+</div>
 
 ## Language
 __English__: Fluent; __Mandarin__: Native; __Taiwanese__: Native;__Cantonese__: Fluent;<br>__Spanish__: DELE Spanish Diploma-Level A2
