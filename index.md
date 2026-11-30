@@ -237,7 +237,7 @@ __Xiamen Television Station__ News Director
 
 <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px 32px; line-height: 1.5; column-count: 1; list-style: none; padding: 0;">
   <li><strong>Programming Languages</strong><br>Python, C++, Java, JavaScript, Swift, GDScript</li>
-  <li><strong>3D &amp; Real-Time Engines</strong><br>Unreal Engine, Unity, Godot Engine, Blender, C4D</li>
+  <li><strong>3D, Mocap &amp; Game Engines</strong><br>Unreal Engine, Unity, Godot, Blender, C4D, MotionBuilder</li>
   <li><strong>Graphics Programming</strong><br>OpenGL, GLSL, p5.js</li>
   <li><strong>Visual Programming</strong><br>TouchDesigner, Max/MSP/Jitter</li>
   <li><strong>Video Editing &amp; VFX</strong><br>Premiere, Final Cut Pro, DaVinci Resolve, After Effects</li>
