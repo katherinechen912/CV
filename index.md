@@ -28,12 +28,12 @@ __Texas A&M University, Doctor of Philosophy in Visual Computing and Interactive
 `2024-2026`
 __Arizona State University, Master of Science in Media Arts and Sciences__
 
-> Researcher at The Imaging Lyceum; PhD Advisor: Prof. Suren Jayasuriya
+> Researcher at The Imaging Lyceum; Advisor: Prof. Suren Jayasuriya
 
 `2015-2019`
-__DePaul University, Master of Fine Art in Film__
+__DePaul University, Master of Fine Arts in Film__
 
-> GPA 3.79/4 MBA: Operation Management, Marketing 
+> GPA 3.79/4; MBA coursework: Operations Management, Marketing 
 
 `2013-2015`
 __Hong Kong Baptist University, Bachelor of Cinema and Television__
@@ -44,8 +44,55 @@ __Hong Kong Baptist University, Bachelor of Cinema and Television__
 __Hong Kong Baptist University, Teaching English as a Second Language__
 > (Transferred)
 
+## Employment
+`2024-2025`
+__The Imaging Lyceum, Arizona State University__ Research Assistant
+> Developed visual computing curriculum materials, usable demos, and instructional videos to support NSF-funded IUSE projects.
+
+`2023-2024`
+__Yalong International__ Senior Manager, Mobile Game Distribution
+> Led game distribution projects on platforms like Bilibili and TikTok, refining strategy around user needs and industry trends.
+
+`2021-2023`
+__Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
+> Led video projects for clients including Shiseido, Dow, and Dior.
+
+> Directed forum and event productions, including the Smart Customer Service Experience Innovation Forum [[video preview](https://www.youtube.com/watch?v=tYXD7bBrYoo)] and the China International Import Expo (CIIE) [[video preview](https://www.youtube.com/watch?v=14wZR4ljDUU)].
+
+> Led work in the Metaverse Lab [[video preview](https://www.youtube.com/watch?v=9xlxTSSj10c)], helping clients explore metaverse and Web3 applications.
+
+`2021`
+__CCTV-10 (Sustainable Fashion & Health Tech Foundation)__ Media Operations Strategist, Project Internship
+> Managed media operations for the project.
+
+`2020-2021`
+__Y-Platform (Multi-channel network)__ Producer
+> Produced 30+ viral videos for a network with 7.2M TikTok followers and 4M Bilibili subscribers.
+
+> Coordinated crew, influencers, and clients like Peking University and People's Daily.
+
+`2017-2020`
+__Homy Casa, Inc.__ Project Coordinator, Photographer (Part-Time)
+> Liaised between Chinese factories and US B2B clients including Amazon, Walmart, and Wayfair; supported sales with market analysis, product videos, and catalogs.
+
+`2016`
+__Stagecoach Entertainment__ Script Reader, Internship
+> Analyzed scripts and wrote coverage.
+
+`2015`
+__Phoenix Satellite Television__ Documentary Director, Internship
+> Directed and edited documentaries.
+
+`2014`
+__Xiamen Television Station__ News Director, Internship
+> Produced news content from ideation to broadcast.
+
 ## Research Experience
-### PhD
+### MS / PhD
+`2026`
+__Extended Abstract (Poster), IEEE VR 2027__ Under Review
+> Title withheld during anonymous review.
+
 `2024–`
 __Ephemeral Echoes — Embodied Ecological Visualization__
 > Studied how gesture-driven interaction with generative point clouds (Kinect/RealSense) can evoke ecological awareness and reflection on human agency.
@@ -83,8 +130,7 @@ __Auteur Theory and Cinematic Styles Analysis__
 > Analyzed the narrative function of color in Zhang Yimou’s *Red Sorghum*.
 
 ## Interactive Installations
-`2025` 
-
+`2025`
 __Ephemeral Echoes__ [[Video Preview](https://youtu.be/2Pf54LgHnb4)]
 > A four-window installation that visualizes the dissolution of bodily presence into a marine environment using depth tracking.
 
@@ -101,14 +147,12 @@ __Embodied Fields__ [[Video Preview](https://youtu.be/aey0_m2SF8w)]
 > A live A/V system using MediaPipe full-body tracking to map a performer's motion to sound synthesis and a 3D avatar.
 
 ## Audiovisual Systems
-`2025` 
-
+`2025`
 __Audiovisual Cosmic Journeys__ [[Video Preview](https://youtu.be/5PhFuaXQtzA)] [[Video Preview](https://youtu.be/ECBigNrOKN8)]
 > An 11-minute real-time A/V performance in TouchDesigner translating MIDI/audio into generative space-inspired visuals.
 
 ## Generative Arts
-`2025` 
-
+`2025`
 __Surge 涌(Yong)__ [[Video Preview](https://youtu.be/I9BRMQ53z5I)]
 > A GLSL-based fluid simulation in TouchDesigner visualizing the continuous transformation of virtual matter driven by turbulence.
 
@@ -129,15 +173,15 @@ __Reconstruction Series__ [[Video Preview](https://youtu.be/L4G0k_DmhNU)] [[Vide
 __iDine__ [[Video Preview](https://youtube.com/shorts/RWs7RjxzRqs?feature=share)] [[Source Code](https://github.com/katherinechen912/iDine)]
 > A modern iOS food ordering application built entirely with SwiftUI. Engineered a real-time global theme manager, bilingual localization (English/Chinese) via decodable JSON, and optimized state management. Designed a sophisticated Glassmorphism UI featuring custom boot animations and translucent components.
 
-__Lycan__ [[Video Preview](https://youtu.be/FbAEFSmrZUQ?si=Sdr0NWHcmY7QQxxJ)]
-> An in-person multiplayer companion app (Swift / SwiftUI) for the classic social deduction game, Werewolf. Engineered a multi-client state synchronization system that orchestrates complex, real-time game data—such as encrypted role distribution and live voting—across players' individual smartphones simultaneously.
+__Lycan__ [[Video Preview](https://youtu.be/FbAEFSmrZUQ)] [[Source Code](https://github.com/katherinechen912/Lycan)]
+> An in-person multiplayer companion app (Swift / SwiftUI) for the classic social deduction game, Werewolf. Players join a nearby game with a 4-digit room code. Engineered peer-to-peer state synchronization with MultipeerConnectivity that sends each role only to its player and keeps game phases and live voting in sync across iPhones and iPads, with no server.
 
-__Patient 23__ [[Video Preview](https://youtu.be/blBuZpgeTR4)]
+__Patient 23__ [[Video Preview](https://youtu.be/blBuZpgeTR4)] [[Source Code](https://github.com/katherinechen912/Patient-23)]
 > A narrative-driven psychological thriller (Swift / SpriteKit) inspired by the atmospheric tension of Silent Hill and Rusty Lake. Completed the core gameplay loop and puzzle mechanics, currently migrating to the Godot engine to achieve advanced 2D visual fidelity and multi-platform capabilities.
 
 ## Games & Web Applications
 `2026`
-__Combat Arena: Survivors__ [[Play Live](https://katherinechan912.itch.io/)] [[Source Code](https://github.com/katherinechen912/Combat-Arena--Survivors)]
+__Combat Arena: Survivors__ [[Play Live](https://katherinechan912.itch.io/combat-arena-survivors)] [[Source Code](https://github.com/katherinechen912/Combat-Arena--Survivors)]
 > A fast-paced 2D Survivors-like arena action game developed in Godot 4. Engineered a custom exponential XP curve for late-game balancing, an animation state machine, auto-attack targeting, and designed a custom retro-cyberpunk UI/HUD.
 
 `2025` 
@@ -146,6 +190,9 @@ __MovieBot__ [[Live Demo](https://moviebot-plus.streamlit.app/)] [[Video Preview
 
 ## Film & Real-Time Cinematics
 `2026`
+__SANDFALL__ [[Video Preview](https://www.youtube.com/watch?v=ogijNfODH20)]
+> A sci-fi CG short driven by motion capture. Performances were captured with 44 Vicon Vantage 5 cameras, retargeted to MetaHuman characters in MotionBuilder, and edited in Unreal Engine 5 Sequencer.
+
 __Echoes of Osaka__ [[Video Preview](https://www.youtube.com/watch?v=CiP7bFPu6ow)]
 > A real-time 3D cinematic short film utilizing Unreal Engine 5 to explore spatial storytelling and real-time rendering workflows.
 
@@ -187,52 +234,6 @@ __The Sword in Qin__ [[video preview](https://youtu.be/FnCVFK1JDrY)]
 >
 > Award Winner: India Film Fest, WorldFest-Houston, etc. (3 in total)
 
-## Employment
-`2024-2025`
-__The Imaging Lyceum__ Research Assistant
-> Developing visual computing curriculum materials, usable demos, and instructional videos to support NSF-funded IUSE projects.
-
-`2023-`
-__Yalong International__ Senior Manager, Mobile Game Distribution
-> Led game distribution projects on platforms like Bilibili and TikTok, optimizing for industry trends and user needs.
-
-> Refined strategies based on user requirements to enhance business outcomes and stay ahead of industry shifts.
-
-`2021-2023`
-__Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
-> Spearheaded video projects for clients like Shiseido, Dow, and Dior, transforming visions into visual narratives.
-
-> Directed high-quality forum and event productions, including the Smart Customer Service Experience Innovation Forum [[video preview](https://www.youtube.com/watch?v=tYXD7bBrYoo)] and the China International Import Expo (CIIE) [[video preview](https://www.youtube.com/watch?v=14wZR4ljDUU)].
-
-> Led in the Metaverse Lab [[video preview](https://www.youtube.com/watch?v=9xlxTSSj10c)], aiding clients in embracing the decentralized Metaverse and Web3 economy.
-
-`2020-2021`
-__Y-Platform (Multi-channel network)__ Producer
-> Crafted 30+ viral videos with premium content, amassing 7.2M TikTok followers and 4M Bilibili subscribers.
-
-> Streamlined coordination among crew, influencers, and clients like Peking University and People's Daily.
-
-`2017-2020`
-__Homy Casa, Inc.__ Project Coordinator, Photographer
-> Liaised between Chinese factories and top US B2B clients like Amazon, Walmart, and Wayfair, driving sales through market analysis
-> and enhanced marketing materials, including videos and catalogs.
-
-`2021`
-__CCTV-10 (Sustainable Fashion & Health Tech Foundation)__ Media Operations Strategist
-> Championed the project, turning vision into reality through adept media management.
-
-`2016`
-__Stagecoach Entertainment__ Script Reader
-> Analyzed scripts, offering coverage of critical elements and pinpointing potential hits for varied audiences.
-
-`2015`
-__Phoenix Satellite Television__ Documentary Director
-> Directed and edited documentaries, ensuring compelling narratives and top-tier production quality.
-
-`2015`
-__Xiamen Television Station__ News Director
-> Delivered news content from ideation to broadcast, ensuring cohesive storytelling and high-quality production.
-
 ## Technical Skills
 
 <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px 32px; line-height: 1.5; column-count: 1; list-style: none; padding: 0;">
@@ -247,11 +248,9 @@ __Xiamen Television Station__ News Director
 </ul>
 
 ## Language
-__English__: Fluent; __Mandarin__: Native; __Taiwanese__: Native;__Cantonese__: Fluent;<br>__Spanish__: DELE Spanish Diploma-Level A2
+__English__: Fluent; __Mandarin__: Native; __Taiwanese__: Native; __Cantonese__: Fluent;<br>__Spanish__: DELE Spanish Diploma-Level A2
 
 
 <!-- ### Footer
 
 Last updated: May 2026 -->
-
-
