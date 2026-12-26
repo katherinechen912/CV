@@ -64,7 +64,7 @@ __Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
 > [[Forum Video](https://www.youtube.com/watch?v=tYXD7bBrYoo)] [[CIIE Video](https://www.youtube.com/watch?v=14wZR4ljDUU)] [[Metaverse Lab Video](https://www.youtube.com/watch?v=9xlxTSSj10c)]
 
 `2021`
-__CCTV-10 (Sustainable Fashion & Health Tech Foundation)__ Media Operations Strategist, Project Internship
+__CCTV-10 (Sustainable Fashion & Health Tech Foundation)__ Media Operations Strategist (Part-Time)
 > Managed media operations for the project.
 
 `2020-2021`
