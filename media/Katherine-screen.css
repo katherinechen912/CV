@@ -78,16 +78,16 @@ blockquote {
 
 code {
 	font: normal normal;
-	font-size: 60%;
+	font-size: 85%;
 	/*line-height: 1em;*/
 	font-family: Menlo,monospace,sans-serif;
-	color: #aaa;
+	color: #777;
 }
 
 p code {
 	position: absolute;
 	left: -14%;
-	top: 0.13em; /* puts the date on the same baseline as the title */
+	top: 0; /* puts the date on the same baseline as the title */
 }
 
 
