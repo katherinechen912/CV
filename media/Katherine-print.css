@@ -181,6 +181,7 @@ h4 {
 a {
 	color: #0056b3; /* Default link blue */
 	text-decoration: none; /* <-- This removes the underline */
+	white-space: nowrap; /* never split a link across two lines */
 }
 
 a:hover {
