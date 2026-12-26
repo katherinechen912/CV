@@ -87,7 +87,7 @@ code {
 p code {
 	position: absolute;
 	left: -14%;
-	top: 0; /* <-- This line fixes the alignment */
+	top: 0.13em; /* puts the date on the same baseline as the title */
 }
 
 
@@ -157,17 +157,17 @@ h2 {
 	color:  #a00;
 	margin-top: 0;
 	position: relative;
-	line-height: 2em;
-	top: 1.5em;
+	line-height: calc(2em / 1.1); /* same line box as body text */
+	top: calc(2em / 1.1);
 	text-align: right;
 	width: 20%;
 }
 
 h3 {
 	font-size: 1em;
-	line-height: 2em;  
+	line-height: 2em;
 	position: relative;
-	top: 1.5em;          
+	top: 2em;
 	text-align: right;
 	width: 20%;
 }
