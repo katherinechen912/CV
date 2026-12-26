@@ -150,20 +150,23 @@ h2 {
 	color: #a00;
 	margin-top: 0;
 	position: relative;
-	top: 1.5em;
+	line-height: calc(1.5em / 1.1); /* same line box as body text */
+	top: calc(1.5em / 1.1);
 	text-align: right;
 	width: 18%;
+	break-after: avoid; /* keep the heading with its first entry */
 }
 
 
 h3 {
 	font-size: 1em;
-	line-height: 2em; 
-	color: #ccc;
+	line-height: 1.5em;
+	color: #000; /* black label, gray date */
 	position: relative;
 	top: 1.5em;
 	text-align: right;
 	width: 18%;
+	break-after: avoid; /* keep the heading with its first entry */
 }
 
 
@@ -191,9 +194,9 @@ a:active {
 	text-decoration: none; /* <-- This removes the underline on click */
 }
 
-/* This rule MUST come AFTER the 'a' rule to keep your header links gray */
+/* This rule MUST come AFTER the 'a' rule */
 #webaddress a {
-	color: inherit;
+	color: #0056b3; /* same blue as the other links, so they read as links on paper */
 	text-decoration: none;
 }
 
@@ -227,3 +230,8 @@ strong {
 
 
 
+
+/* keep a title on the same page as its description */
+p:has(+ blockquote) {
+	break-after: avoid;
+}
