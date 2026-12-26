@@ -57,9 +57,11 @@ __Yalong International__ Senior Manager, Mobile Game Distribution
 __Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
 > Led video projects for clients including Shiseido, Dow, and Dior.
 
-> Directed forum and event productions, including the Smart Customer Service Experience Innovation Forum [[video preview](https://www.youtube.com/watch?v=tYXD7bBrYoo)] and the China International Import Expo (CIIE) [[video preview](https://www.youtube.com/watch?v=14wZR4ljDUU)].
+> Directed forum and event productions, including the Smart Customer Service Experience Innovation Forum and the China International Import Expo (CIIE).
 
-> Led work in the Metaverse Lab [[video preview](https://www.youtube.com/watch?v=9xlxTSSj10c)], helping clients explore metaverse and Web3 applications.
+> Led work in the Metaverse Lab, helping clients explore metaverse and Web3 applications.
+
+> [[Forum Video](https://www.youtube.com/watch?v=tYXD7bBrYoo)] [[CIIE Video](https://www.youtube.com/watch?v=14wZR4ljDUU)] [[Metaverse Lab Video](https://www.youtube.com/watch?v=9xlxTSSj10c)]
 
 `2021`
 __CCTV-10 (Sustainable Fashion & Health Tech Foundation)__ Media Operations Strategist, Project Internship
@@ -196,7 +198,7 @@ __SANDFALL__ [[Video Preview](https://www.youtube.com/watch?v=ogijNfODH20)]
 __Echoes of Osaka__ [[Video Preview](https://www.youtube.com/watch?v=CiP7bFPu6ow)]
 > A real-time 3D cinematic short film utilizing Unreal Engine 5 to explore spatial storytelling and real-time rendering workflows.
 
-__Dust in the Wind__ [[video preview](https://vimeo.com/421269223?fl=pl&fe=sh)]
+__Dust in the Wind__ [[Video Preview](https://vimeo.com/421269223?fl=pl&fe=sh)]
 `2020`
 > Official Selections: Orlando International Film Fest, etc. (9 in total)
 >
@@ -204,13 +206,13 @@ __Dust in the Wind__ [[video preview](https://vimeo.com/421269223?fl=pl&fe=sh)]
 >
 > Award Winner: Tripvill International, Independent-Star Munich
 
-__Bury__ [[video preview](https://youtu.be/vQkkPUOiRms)]
+__Bury__ [[Video Preview](https://youtu.be/vQkkPUOiRms)]
 `2019`
 > Official Selections: Rolling Ideas, Reel East Texas, etc. (4 in total)
 >
 > Finalist: Rome Prisma Film Awards
 
-__Promise Me__ [[video preview](https://youtu.be/VDJEbO3byPg)]
+__Promise Me__ [[Video Preview](https://youtu.be/VDJEbO3byPg)]
 `2019`
 > Official Selections: San Francisco Short, etc. (7 in total)
 >
@@ -218,7 +220,7 @@ __Promise Me__ [[video preview](https://youtu.be/VDJEbO3byPg)]
 >
 > Award Winner: Falcon International Film Fest
 
-__Memories__ [[video preview](https://youtu.be/W8IQD60tcD8)]
+__Memories__ [[Video Preview](https://youtu.be/W8IQD60tcD8)]
 `2018`
 > Official Selections: Vegas Cinefest International Fest, etc. (6 in total)
 >
@@ -226,7 +228,7 @@ __Memories__ [[video preview](https://youtu.be/W8IQD60tcD8)]
 >
 > Award Winner: Feel The Reel International Film Fest
 
-__The Sword in Qin__ [[video preview](https://youtu.be/FnCVFK1JDrY)]
+__The Sword in Qin__ [[Video Preview](https://youtu.be/FnCVFK1JDrY)]
 `2018`
 > Official Selections: Bharat International Film Fest, etc. (6 in total)
 >
