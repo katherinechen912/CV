@@ -28,7 +28,7 @@ __Texas A&M University, Doctor of Philosophy in Visual Computing and Interactive
 `2024-2026`
 __Arizona State University, Master of Science in Media Arts and Sciences__
 
-> Researcher at The Imaging Lyceum; Advisor: Prof. Suren Jayasuriya
+> Funded Graduate Research Assistant, The Imaging Lyceum (2024-2025); Advisor: Prof. Suren Jayasuriya
 
 `2015-2019`
 __DePaul University, Master of Fine Arts in Film__
@@ -46,7 +46,7 @@ __Hong Kong Baptist University, Teaching English as a Second Language__
 
 ## Employment
 `2024-2025`
-__The Imaging Lyceum, Arizona State University__ Research Assistant
+__The Imaging Lyceum, Arizona State University__ Graduate Research Assistant
 > Developed visual computing curriculum materials, usable demos, and instructional videos to support NSF-funded IUSE projects.
 
 `2023-2024`
@@ -88,7 +88,7 @@ __Xiamen Television Station__ News Director, Internship
 > Produced news content from ideation to broadcast.
 
 ## Research Experience
-### MS / PhD
+### PhD
 `2026`
 __Extended Abstract (Poster), IEEE VR 2027__ Under Review
 > Title withheld during anonymous review.
@@ -254,3 +254,5 @@ __English__: Fluent; __Mandarin__: Native; __Taiwanese__: Native; __Cantonese__:
 <!-- ### Footer
 
 Last updated: May 2026 -->
+
+
