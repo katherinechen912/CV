@@ -207,7 +207,7 @@ __Embodied Fields__ [[Video Preview](https://youtu.be/aey0_m2SF8w)]
 ## Audiovisual Systems
 `2027`
 __Toccata__ Upcoming, February 2027
-> Immersive dome visuals for a live solo marimba performance of Anna Ignatowicz-Glińska's composition, shown on the LED dome of the Omni Theater, Fort Worth. Created with ComfyUI and TouchDesigner, with imagery timed to the music.
+> Immersive dome visuals, timed to the music, for a live solo marimba performance of Anna Ignatowicz-Glińska's composition, shown on the LED dome of the Omni Theater, Fort Worth.
 
 `2025`
 __Audiovisual Cosmic Journeys__ [[Video Preview](https://youtu.be/5PhFuaXQtzA)] [[Video Preview](https://youtu.be/ECBigNrOKN8)]
