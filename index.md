@@ -24,7 +24,7 @@ title: Yujun/Katherine Chen's CV
 `2026-`
 __Texas A&M University, Doctor of Philosophy in Visual Computing and Interactive Media__
 
-> Graduate Research Assistant (2026-); XR research with Dr. Sabarish V. Babu; dome project with Dr. Jinsil Hwaryoung Seo, Soft Interaction Lab
+> Graduate Research Assistant (2026-); Dr. Sabarish V. Babu; Dr. Jinsil Hwaryoung Seo, Soft Interaction Lab
 
 > Expected graduation: May 2029
 
@@ -48,6 +48,12 @@ __Hong Kong Baptist University, Teaching English as a Second Language__
 > (Transferred)
 
 ## Employment
+`2026-`
+__Texas A&M University__ Graduate Research Assistant
+> Conducting XR (VR/AR) research with Dr. Sabarish V. Babu.
+
+> Creating TouchDesigner visuals for an LED dome project with the Soft Interaction Lab.
+
 `2024-2025`
 __The Imaging Lyceum, Arizona State University__ Graduate Research Assistant
 > Developed visual computing curriculum materials, usable demos, and instructional videos to support NSF-funded IUSE projects.
