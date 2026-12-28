@@ -18,12 +18,13 @@ title: Yujun/Katherine Chen's CV
 </div>
 
 ## Research Interests
->  Human-Centered Real-Time Systems; Embodied Interaction, Ambient Sensing & Somaesthetic Design; Generative Art, Audiovisual Systems & Virtual Production
+>  Human-Centered Real-Time Systems; Embodied Interaction, Motion Capture, Ambient Sensing & Somaesthetic Design; Generative Art, Audiovisual Systems & Virtual Production
   
 ## Education
 `2026-`
 __Texas A&M University, Doctor of Philosophy in Visual Computing and Interactive Media__
 
+> Graduate Research Assistant (2026-); XR research with Dr. Sabarish V. Babu; dome project with Dr. Jinsil Hwaryoung Seo, Soft Interaction Lab
 
 `2024-2026`
 __Arizona State University, Master of Science in Media Arts and Sciences__
