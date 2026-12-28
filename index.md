@@ -13,7 +13,7 @@ title: Yujun/Katherine Chen's CV
 |
 <a href="https://katherinechen912.github.io/CV/media-portfolio.html">Media Portfolio</a>
 |
-<i class="fa fa-wix"></i> <a href="https://www.chenyujun.com/">Portfolio</a>
+<i class="fa fa-wix"></i> <a href="https://www.chenyujun.com/">Website</a>
 |
 <i class="fa fa-github"></i> <a href="https://github.com/katherinechen912?tab=repositories">Github</a>
 

@@ -19,9 +19,12 @@ tr{break-inside:avoid}
 .film p{line-height:1.7em}
 .film b{font-weight:bold;color:#777;margin-right:.3em}
 .film em.o{font-weight:normal;font-style:italic}
-.sub{width:65%;text-align:right;font-family:"Avenir Next",sans-serif;font-size:165%;font-weight:400;color:#777;line-height:1.3em;margin:-.75em 0 1em}
+.sub{display:none} /* on screen the bold item in the link line says which page this is */
+.here{color:#000;font-weight:bold}
+@media screen{#webaddress{font-size:clamp(11px,1vw,130%)}}
 @media print{
-.sub{width:100%;text-align:center;font-size:14pt;margin:.2em 0 0}
+.sub{display:block;text-align:center;font-family:"Avenir Next",sans-serif;font-size:14pt;color:#555;margin:.3em 0 0}
+.here,.here+.sep{display:none}
 h2.mp,h2.long{width:100%;text-align:left;top:0;font-size:11pt;line-height:1.4em;margin:1.1em 0 .25em;padding-bottom:.15em;border-bottom:1px solid #a00}
 table.mp{left:0;width:100%;margin-bottom:0}
 table.mp th,table.mp td{font-size:8.5pt;line-height:1.35em;padding:.32em 0}
@@ -47,7 +50,9 @@ p code{position:static;float:right;font-size:8.5pt;color:#777}
 |
 <a href="https://katherinechen912.github.io/CV/">CV</a>
 |
-<a href="https://www.chenyujun.com/">Portfolio</a>
+<span class="here">Media Portfolio</span>
+<span class="sep">|</span>
+<a href="https://www.chenyujun.com/">Website</a>
 |
 <a href="https://github.com/katherinechen912?tab=repositories">Github</a>
 </div>
@@ -126,7 +131,7 @@ p code{position:static;float:right;font-size:8.5pt;color:#777}
 <blockquote class="film"><p><em class="o">Xie Pianxian possesses the token of &#x27;Qi&#x27; and has slain many who sought to steal it. However, when he receives an order to eliminate the next intruder, he discovers that it is none other than his old friend, Lee Xiefang.</em></p><p>Producer, Sound/Music Editor</p><p><b>Official Selection</b> Sanctuary International Film Festival &middot; Bharat International Film Festival &middot; SIP Film Festival &middot; Top Indie Film Awards &middot; First-Time Filmmaker Sessions &middot; Lift-Off Sessions</p><p><b>Semi-Finalist / Finalist</b> ShanghaiPRIDE Film Festival</p><p><b>Award Winner</b> WorldFest Houston International Film Festival &middot; India Film Festival</p></blockquote>
 <p><strong>Coporeal</strong> [<a href="https://youtu.be/4fvArbg5GW0">Video Preview</a>]</p>
 <blockquote class="film"><p><em class="o">A young couple, grieving the loss of their daughter, discovers something shocking on her birthday.</em></p><p>Producer, Production Designer</p><p><b>Official Selection</b> Santa Fe Film Festival &middot; Diabolical Horror Film Festival &middot; Fantasm&#x27;s Shock Reel Cinema Film Festival</p></blockquote>
-<p><code>2016</code> <strong>Evelyn</strong></p>
+<p><code>2016</code> <strong>Evelyn</strong> [<a href="https://www.chenyujun.com/narrative">Video Preview</a>]</p>
 <blockquote class="film"><p><em class="o">A young man, torn by conflicting emotions, wrestles with his relationship between his girlfriend and his mysterious lover.</em></p><p>Producer</p><p><b>Official Selection</b> Chilliwack Independent Festival</p><p><b>Semi-Finalist / Finalist</b> 26th International Film Festival Golden Beggar</p></blockquote>
 <p><strong>And Now Makes Three</strong> [<a href="https://vimeo.com/159316215?share=copy">Video Preview</a>]</p>
 <blockquote class="film"><p><em class="o">Charles tries a final effort to reconnect with his estranged wife, whose focus has shifted from them as a couple, to them as parents.</em></p><p>Producer, Production Designer</p><p><b>Official Selection</b> Sidewalk Film Festival</p></blockquote>
