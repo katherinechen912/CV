@@ -64,7 +64,7 @@ p {
 	left: 28%;
 	margin-bottom: 0;
 	margin-right: 0;
-	width: 65%;
+	width: 69%;
 }
 
 blockquote {
@@ -83,14 +83,14 @@ code {
 
 p code {
 	position: absolute;
-	left: -14%;
+	left: -13.2%;
 	top: 0; /* <-- This line fixes the alignment */
 }
 
 ul { 
 	position: relative;
 	left: 28%;
-	width: 65%;
+	width: 69%;
 	margin-bottom: 0;
 	margin-top: 0;
 	 columns: 3;
@@ -251,16 +251,9 @@ blockquote {
 	break-inside: avoid;
 }
 
-/* links sit in their own column at the right edge, on the title line */
-p:has(.links) {
-	display: flow-root;
-}
-
-.links {
-	float: right;
-	margin-left: 2em;
-}
-
-.links a + a, .inline-links a + a {
-	margin-left: 1.2em;
+/* body text lines up on both sides */
+blockquote p {
+	text-align: justify;
+	-webkit-hyphens: manual;
+	hyphens: manual;
 }
