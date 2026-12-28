@@ -78,7 +78,7 @@ code {
 	font: normal normal;
 	font-size: 80%;
 	font-family: Menlo,monospace,sans-serif;
-	color: #ccc;
+	color: #888;
 }
 
 p code {
@@ -132,6 +132,11 @@ h1 {
   position: relative;
   line-height: 1em;
   position: relative;
+}
+
+h1 {
+  width: 100%;
+  text-align: center;
 }
 
 h1 strong {
@@ -203,11 +208,10 @@ a:active {
 
 #webaddress {
 	margin-top: 1em;
-	position: relative;
-	left: 28%;
-	color: #ccc;
+	text-align: center; /* full width, so the last links are not cut off on paper */
+	color: #aaa;
 	font-family: Menlo,monospace,sans-serif;
-	font-size: 100%;
+	font-size: 7.8pt;
 }
 
 #webaddress a {
