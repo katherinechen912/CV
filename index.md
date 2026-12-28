@@ -23,48 +23,48 @@ title: Yujun/Katherine Chen's CV
 >  Human-Centered Real-Time Systems; Embodied & Movement-Based Interaction, Ambient Sensing & Somaesthetic Design; Generative Art, Audiovisual Systems & Virtual Production
   
 ## Education
-`2026-`
+`2026–`
 __Texas A&M University, Doctor of Philosophy in Visual Computing and Interactive Media__
 
-> Graduate Research Assistant (2026-); Dr. Sabarish V. Babu; Dr. Jinsil Hwaryoung Seo, Soft Interaction Lab
+> Graduate Research Assistant (2026–); Dr. Sabarish V. Babu; Dr. Jinsil Hwaryoung Seo
 
 > Expected graduation: May 2029
 
-`2024-2026`
+`2024–2026`
 __Arizona State University, Master of Science in Media Arts and Sciences__
 
-> Funded Graduate Research Assistant, The Imaging Lyceum (2024-2025); Advisor: Prof. Suren Jayasuriya
+> Graduate Research Assistant, The Imaging Lyceum (2024–2025); Advisor: Prof. Suren Jayasuriya
 
-`2015-2019`
+`2015–2019`
 __DePaul University, Master of Fine Arts in Film__
 
 > GPA 3.79/4; MBA coursework: Operations Management, Marketing 
 
-`2013-2015`
+`2013–2015`
 __Hong Kong Baptist University, Bachelor of Cinema and Television__
 
 > Relevant Coursework: Mass Communication; Media Research Methods
 
-`2011-2013`
+`2011–2013`
 __Hong Kong Baptist University, Teaching English as a Second Language__
 > (Transferred)
 
 ## Employment
-`2026-`
+`2026–`
 __Texas A&M University__ Graduate Research Assistant
 > Conducting XR (VR/AR) research with Dr. Sabarish V. Babu.
 
-> Creating TouchDesigner visuals for an LED dome project with the Soft Interaction Lab.
+> Creating TouchDesigner visuals for an LED dome project with Dr. Jinsil Hwaryoung Seo.
 
-`2024-2025`
+`2024–2025`
 __The Imaging Lyceum, Arizona State University__ Graduate Research Assistant
 > Developed visual computing curriculum materials, usable demos, and instructional videos to support NSF-funded IUSE projects.
 
-`2023-2024`
+`2023–2024`
 __Yalong International__ Senior Manager, Mobile Game Distribution
 > Led game distribution projects on platforms like Bilibili and TikTok, refining strategy around user needs and industry trends.
 
-`2021-2023`
+`2021–2023`
 __Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
 > Led video projects for clients including Shiseido, Dow, and Dior.
 
@@ -74,17 +74,17 @@ __Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
 
 > [[Forum Video](https://www.youtube.com/watch?v=tYXD7bBrYoo)] [[CIIE Video](https://www.youtube.com/watch?v=14wZR4ljDUU)] [[Metaverse Lab Video](https://www.youtube.com/watch?v=9xlxTSSj10c)]
 
-`2020-2021`
+`2020–2021`
 __Y-Platform (Multi-channel network)__ Producer
-> Produced 30+ viral videos for a network with 7.2M TikTok followers and 4M Bilibili subscribers.
+> Produced 30+ viral videos for a network with 8M Douyin followers and 4.5M Bilibili subscribers.
 
 > Coordinated crew, influencers, and clients like Peking University and People's Daily.
 
-`2017-2020`
+`2017–2020`
 __Homy Casa, Inc.__ Project Coordinator, Photographer (Part-Time)
 > Liaised between Chinese factories and US B2B clients including Amazon, Walmart, and Wayfair; supported sales with market analysis, product videos, and catalogs.
 
-`2014-2021`
+`2014–2021`
 __Film & Broadcast Media__
 > CCTV-10, Media Operations Strategist, part-time project (2021); Stagecoach Entertainment, Script Reader, internship (2016); Phoenix Satellite Television, Documentary Director, internship (2015); Xiamen Television Station, News Director, internship (2014).
 
@@ -180,7 +180,7 @@ __Memories__ <span class="lk">[[Video Preview](https://youtu.be/W8IQD60tcD8)]</s
 > Award Winner: Feel The Reel International Film Fest
 
 __The Sword in Qin__ <span class="lk">[[Video Preview](https://youtu.be/FnCVFK1JDrY)]</span>
-`2018`
+`2017`
 > Official Selections: Bharat International Film Fest, etc. (6 in total)
 >
 > Semi-Finalist: ShanghaiPRIDE Film Festival
@@ -233,22 +233,22 @@ __Reconstruction Series__ <span class="lk">[[Video Preview](https://youtu.be/L4G
 ## iOS & Mobile Development
 `2026` 
 __iDine__ <span class="lk">[[Video Preview](https://youtube.com/shorts/RWs7RjxzRqs?feature=share)] [[Source Code](https://github.com/katherinechen912/iDine)]</span>
-> A modern iOS food ordering application built entirely with SwiftUI. Engineered a real-time global theme manager, bilingual localization (English/Chinese) via decodable JSON, and optimized state management. Designed a sophisticated Glassmorphism UI featuring custom boot animations and translucent components.
+> An iOS food-ordering app built in SwiftUI, with switchable themes, English/Chinese localization, and custom boot animations.
 
 __Lycan__ <span class="lk">[[Video Preview](https://youtu.be/FbAEFSmrZUQ)] [[Source Code](https://github.com/katherinechen912/Lycan)]</span>
-> An in-person multiplayer companion app (Swift / SwiftUI) for the classic social deduction game, Werewolf. Players join a nearby game with a 4-digit room code. Engineered peer-to-peer state synchronization with MultipeerConnectivity that sends each role only to its player and keeps game phases and live voting in sync across iPhones and iPads, with no server.
+> A SwiftUI companion app for in-person Werewolf games. Nearby iPhones and iPads join with a room code, and roles, phases, and votes stay in sync over MultipeerConnectivity, with no server.
 
 __Patient 23__ <span class="lk">[[Video Preview](https://youtu.be/blBuZpgeTR4)] [[Source Code](https://github.com/katherinechen912/Patient-23)]</span>
-> A narrative-driven psychological thriller (Swift / SpriteKit) inspired by the atmospheric tension of Silent Hill and Rusty Lake. Completed the core gameplay loop and puzzle mechanics, currently migrating to the Godot engine to achieve advanced 2D visual fidelity and multi-platform capabilities.
+> A psychological thriller puzzle game (Swift / SpriteKit) with a complete core gameplay loop, now being ported to Godot.
 
 ## Games & Web Applications
 `2026`
 __Combat Arena: Survivors__ <span class="lk">[[Play Live](https://katherinechan912.itch.io/combat-arena-survivors)] [[Source Code](https://github.com/katherinechen912/Combat-Arena--Survivors)]</span>
-> A fast-paced 2D Survivors-like arena action game developed in Godot 4. Engineered a custom exponential XP curve for late-game balancing, an animation state machine, auto-attack targeting, and designed a custom retro-cyberpunk UI/HUD.
+> A 2D survivors-like arena game built in Godot 4, with a custom XP curve for late-game balance, auto-attack targeting, an animation state machine, and a retro-cyberpunk UI.
 
 `2025` 
 __MovieBot__ <span class="lk">[[Live Demo](https://moviebot-plus.streamlit.app/)] [[Video Preview](https://drive.google.com/file/d/1A2DTiE2tXMLmaDVR5RnXrETQrA1JKU1H/view?usp=sharing)]</span>
-> A multimodal chatbot built with Streamlit. Integrates IMDb data for intelligent film recommendations, nltk for natural language processing and sentiment analysis of movie reviews, and OpenCV for visual data processing.
+> A multimodal chatbot built with Streamlit that recommends films from IMDb data, analyzes the sentiment of movie reviews with NLTK, and processes images with OpenCV.
 
 ## Technical Skills
 
