@@ -252,7 +252,7 @@ __MovieBot__ <span class="lk">[[Live Demo](https://moviebot-plus.streamlit.app/)
 
 <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px 32px; line-height: 1.5; column-count: 1; list-style: none; padding: 0;">
   <li><strong>Programming Languages</strong><br>Python, C++, Java, JavaScript, Swift, GDScript</li>
-  <li><strong>3D, Mocap &amp; Game Engines</strong><br>Unreal Engine, Unity, Godot, Blender, C4D, MotionBuilder</li>
+  <li><strong>3D, Mocap &amp; Game Engines</strong><br>Unreal Engine, Unity, Godot, Houdini, Blender, C4D, MotionBuilder</li>
   <li><strong>Graphics Programming</strong><br>OpenGL, GLSL, p5.js</li>
   <li><strong>Machine Learning &amp; 3D Reconstruction</strong><br>PyTorch, 3D Gaussian Splatting (gsplat), OpenCV, NLTK</li>
   <li><strong>Visual Programming</strong><br>TouchDesigner, Max/MSP/Jitter</li>
