@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Montserrat Web";
+  src: url("Montserrat-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 ter/* http://meyerweb.com/eric/tools/css/reset/ 
    v2.0 | 20110126
    License: none (public domain)
@@ -129,7 +137,7 @@ h1,h2,h3,h4 {
 }
 
 h1 {
-  font-family: "Avenir Next", sans-serif;
+  font-family: "Avenir Next", "Montserrat Web", sans-serif;
   text-align: right;
 	margin-top: 1.5em;
   /* font-size: 40pt; */
