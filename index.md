@@ -7,7 +7,7 @@ title: Yujun/Katherine Chen's CV
 <div id="webaddress">
 <a href="mailto:Katherinechan912@tamu.edu">Katherinechan912@tamu.edu</a>
 |
-<i class="fa fa-vimeo"></i> <a href="https://vimeo.com/473333435">Film Showreel</a>
+<i class="fa fa-youtube"></i> <a href="https://youtu.be/_PlfM061eK0">Film Showreel</a>
 |
 <i class="fa fa-youtube"></i> <a href="https://youtu.be/uc_bUJie5BQ">Interactive Showreel</a>
 |
