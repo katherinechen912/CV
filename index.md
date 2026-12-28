@@ -223,16 +223,16 @@ __Audiovisual Cosmic Journeys__ [[Video Preview](https://youtu.be/5PhFuaXQtzA)] 
 
 ## Generative Arts
 `2025`
-__Surge 涌(Yong)__ [[Video Preview](https://youtu.be/I9BRMQ53z5I)]
+__Surge__ [[Video Preview](https://youtu.be/I9BRMQ53z5I)]
 > A GLSL-based fluid simulation in TouchDesigner visualizing the continuous transformation of virtual matter driven by turbulence.
 
-__Luminous Currents 光流__ [[Video Preview](https://drive.google.com/file/d/1QCz0DjQ5DUXM7I83V-B0B64dfizxx_3s/view?usp=sharing)]
+__Luminous Currents__ [[Video Preview](https://drive.google.com/file/d/1QCz0DjQ5DUXM7I83V-B0B64dfizxx_3s/view?usp=sharing)]
 > A real-time fluid simulation exploring the behavior of digital energy as it flows, collides, and dissolves in a feedback field.
 
-__Transient Plexus 瞬息之网__ [[Video Preview](https://youtu.be/1bCLEZgFL5M)]
+__Transient Plexus__ [[Video Preview](https://youtu.be/1bCLEZgFL5M)]
 > A generative visualization of fleeting connection, where particles weave transient networks that appear, fracture, and fade.
 
-__The Garden 浮生之庭__ [[Video Preview](https://youtu.be/O3RlPe0IDlc)]
+__The Garden__ [[Video Preview](https://youtu.be/O3RlPe0IDlc)]
 > A generative point-cloud environment that constructs an ever-evolving digital ecosystem of light and motion.
 
 __Reconstruction Series__ [[Video Preview](https://youtu.be/L4G0k_DmhNU)] [[Video Preview](https://youtu.be/Jz_ASvKmbbw)] [[Video Preview](https://youtu.be/5Dw_YgRYyxM)]
