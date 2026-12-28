@@ -74,10 +74,6 @@ __Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
 
 > [[Forum Video](https://www.youtube.com/watch?v=tYXD7bBrYoo)] [[CIIE Video](https://www.youtube.com/watch?v=14wZR4ljDUU)] [[Metaverse Lab Video](https://www.youtube.com/watch?v=9xlxTSSj10c)]
 
-`2021`
-__CCTV-10 (Sustainable Fashion & Health Tech Foundation)__ Media Operations Strategist (Part-Time)
-> Managed media operations for the project.
-
 `2020-2021`
 __Y-Platform (Multi-channel network)__ Producer
 > Produced 30+ viral videos for a network with 7.2M TikTok followers and 4M Bilibili subscribers.
@@ -88,9 +84,9 @@ __Y-Platform (Multi-channel network)__ Producer
 __Homy Casa, Inc.__ Project Coordinator, Photographer (Part-Time)
 > Liaised between Chinese factories and US B2B clients including Amazon, Walmart, and Wayfair; supported sales with market analysis, product videos, and catalogs.
 
-`2014-2016`
-__Film & TV Internships__
-> Script Reader, Stagecoach Entertainment (Los Angeles); Documentary Director, Phoenix Satellite Television (Beijing); News Director, Xiamen Television Station.
+`2014-2021`
+__Other Film & TV Experience__
+> CCTV-10, Media Operations Strategist, part-time project (2021); Stagecoach Entertainment, Script Reader, internship (2016); Phoenix Satellite Television, Documentary Director, internship (2015); Xiamen Television Station, News Director, internship (2014).
 
 ## Research Experience
 ### PhD
