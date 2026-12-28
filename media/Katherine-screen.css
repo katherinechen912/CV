@@ -261,6 +261,11 @@ blockquote p {
 	hyphens: manual;
 }
 
+/* an entry with no description keeps the usual gap before the next entry */
+#content > p + p {
+	margin-top: .3em;
+}
+
 /* links sit at the right end of the title line; they drop below it when there is no room */
 .lk {
 	float: right;
