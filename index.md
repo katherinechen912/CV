@@ -85,7 +85,7 @@ __Homy Casa, Inc.__ Project Coordinator, Photographer (Part-Time)
 > Liaised between Chinese factories and US B2B clients including Amazon, Walmart, and Wayfair; supported sales with market analysis, product videos, and catalogs.
 
 `2014-2021`
-__Other Film & TV Experience__
+__Film & Broadcast Media__
 > CCTV-10, Media Operations Strategist, part-time project (2021); Stagecoach Entertainment, Script Reader, internship (2016); Phoenix Satellite Television, Documentary Director, internship (2015); Xiamen Television Station, News Director, internship (2014).
 
 ## Research Experience
