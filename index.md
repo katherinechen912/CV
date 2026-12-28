@@ -18,7 +18,7 @@ title: Yujun/Katherine Chen's CV
 </div>
 
 ## Research Interests
->  Human-Centered Real-Time Systems; Embodied Interaction, Motion Capture, Ambient Sensing & Somaesthetic Design; Generative Art, Audiovisual Systems & Virtual Production
+>  Human-Centered Real-Time Systems; Embodied & Movement-Based Interaction, Ambient Sensing & Somaesthetic Design; Generative Art, Audiovisual Systems & Virtual Production
   
 ## Education
 `2026-`
