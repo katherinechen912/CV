@@ -102,8 +102,8 @@ __The Expanded Piano — Audio Augmented Reality__
 > Studied how audiences experience an augmented piano installation, using questionnaires and interviews.
 
 `2026–`
-__Virtual Human Assistants in Augmented Reality (working title)__ In Progress
-> Animating conversational virtual humans in Unity for Meta Quest; user study planned for January 2027.
+__Virtual Human Assistants in Augmented Reality (working title)__ Ongoing
+> Animating LLM-powered conversational virtual humans in Unity for a user study on Meta Quest.
 
 `2024–`
 __Ephemeral Echoes — Embodied Ecological Visualization__
