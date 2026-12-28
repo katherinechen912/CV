@@ -113,6 +113,10 @@ __The Expanded Piano — Audio Augmented Reality__
 __Virtual Human Assistants in Augmented Reality (working title)__ Ongoing
 > Animating LLM-powered conversational virtual humans in Unity for a user study on Meta Quest.
 
+`2026`
+__Close-Up Detail in 3D Gaussian Splatting — Deep Learning Course Project__
+> Studied how adding close-up photos to a 3D Gaussian Splatting capture affects the rest of the scene, and compared anti-aliasing and supersampling as remedies. Experiments used gsplat (PyTorch) with Unreal Engine renders and real photo sets.
+
 `2024–`
 __Ephemeral Echoes — Embodied Ecological Visualization__
 > Studied how gesture-driven interaction with generative point clouds (Kinect/RealSense) can evoke ecological awareness and reflection on human agency.
@@ -264,6 +268,7 @@ __MovieBot__ [[Live Demo](https://moviebot-plus.streamlit.app/)] [[Video Preview
   <li><strong>Programming Languages</strong><br>Python, C++, Java, JavaScript, Swift, GDScript</li>
   <li><strong>3D, Mocap &amp; Game Engines</strong><br>Unreal Engine, Unity, Godot, Blender, C4D, MotionBuilder</li>
   <li><strong>Graphics Programming</strong><br>OpenGL, GLSL, p5.js</li>
+  <li><strong>Machine Learning &amp; 3D Reconstruction</strong><br>PyTorch, 3D Gaussian Splatting (gsplat), OpenCV, NLTK</li>
   <li><strong>Visual Programming</strong><br>TouchDesigner, Max/MSP/Jitter</li>
   <li><strong>Video Editing &amp; VFX</strong><br>Premiere, Final Cut Pro, DaVinci Resolve, After Effects</li>
   <li><strong>Design Tools</strong><br>Photoshop, Illustrator, InDesign, Procreate, Spline, Mental Canvas</li>
