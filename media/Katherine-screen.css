@@ -228,6 +228,20 @@ strong {
 		width: 65%;
 }
 
+/* links sit in their own column at the right edge, on the title line */
+p:has(.links) {
+	display: flow-root;
+}
+
+.links {
+	float: right;
+	margin-left: 2em;
+}
+
+.links a + a, .inline-links a + a {
+	margin-left: 1.2em;
+}
+
 #technical
 
 /*
