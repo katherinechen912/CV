@@ -243,6 +243,27 @@ blockquote p {
 	hyphens: manual;
 }
 
+/* links sit at the right end of the title line; they drop below it when there is no room */
+.lk {
+	float: right;
+	white-space: nowrap;
+	margin-left: 1em;
+}
+
+/* a title line keeps its links inside it */
+p:has(> .lk) {
+	display: flow-root;
+}
+
+/* on a phone the links follow the title, as before */
+@media (max-width: 760px) {
+	.lk {
+		float: none;
+		white-space: normal;
+		margin-left: 0;
+	}
+}
+
 #technical
 
 /*

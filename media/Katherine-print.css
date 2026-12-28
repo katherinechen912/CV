@@ -142,9 +142,18 @@ h1 {
   position: relative;
 }
 
+/* CV header: the name and the link line start at the year column */
 h1 {
+  width: auto;
+  text-align: left;
+  margin-left: 18.9%;
+}
+
+/* the media portfolio keeps its centered header */
+h1:has(+ .sub) {
   width: 100%;
   text-align: center;
+  margin-left: 0;
 }
 
 h1 strong {
@@ -217,10 +226,31 @@ a:active {
 #webaddress {
 	margin-top: 2em; /* air between name, links and first section */
 	margin-bottom: 2.4em;
-	text-align: center; /* full width, so the last links are not cut off on paper */
+	text-align: left;
+	margin-left: 18.9%;
+	white-space: nowrap;
 	color: #aaa;
 	font-family: Menlo,monospace,sans-serif;
+	font-size: 7.3pt; /* six links fit on one line from the year column to the right margin */
+}
+
+.sub ~ #webaddress {
+	text-align: center;
+	margin-left: 0;
+	white-space: normal;
 	font-size: 7.6pt;
+}
+
+/* links sit at the right end of the title line */
+.lk {
+	float: right;
+	white-space: nowrap;
+	margin-left: 1em;
+}
+
+/* a title line keeps its links inside it */
+p:has(> .lk) {
+	display: flow-root;
 }
 
 #webaddress a {
