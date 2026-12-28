@@ -195,7 +195,7 @@ a:active {
 	margin-left: 33%;
 	color: #aaa;
 	font-family: Menlo,monospace,sans-serif;
-	font-size: 130%;
+	font-size: clamp(11px, 1.05vw, 130%); /* shrinks a little so all links stay on one line */
 }
 
 #webaddress a {
