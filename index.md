@@ -26,6 +26,8 @@ __Texas A&M University, Doctor of Philosophy in Visual Computing and Interactive
 
 > Graduate Research Assistant (2026-); XR research with Dr. Sabarish V. Babu; dome project with Dr. Jinsil Hwaryoung Seo, Soft Interaction Lab
 
+> Expected graduation: May 2029
+
 `2024-2026`
 __Arizona State University, Master of Science in Media Arts and Sciences__
 
@@ -95,6 +97,13 @@ __Xiamen Television Station__ News Director, Internship
 `2026`
 __Extended Abstract (Poster), IEEE VR 2027__ Under Review
 > Title withheld during anonymous review.
+
+__The Expanded Piano — Audio Augmented Reality__
+> Studied how audiences experience an augmented piano installation, using questionnaires and interviews.
+
+`2026–`
+__Virtual Human Assistants in Augmented Reality (working title)__ In Progress
+> Animating conversational virtual humans in Unity for Meta Quest; user study planned for January 2027.
 
 `2024–`
 __Ephemeral Echoes — Embodied Ecological Visualization__
