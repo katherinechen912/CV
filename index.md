@@ -26,6 +26,8 @@ __Texas A&M University, Doctor of Philosophy in Visual Computing and Interactive
 
 > Graduate Research Assistant (2026-); Dr. Sabarish V. Babu; Dr. Jinsil Hwaryoung Seo, Soft Interaction Lab
 
+> Expected graduation: May 2029
+
 `2024-2026`
 __Arizona State University, Master of Science in Media Arts and Sciences__
 
