@@ -183,7 +183,7 @@ h2 {
 h3 {
 	font-size: 1em;
 	line-height: 1.5em;
-	color: #000; /* black label, gray date */
+	color: #777; /* gray, one level below the red headings */
 	position: relative;
 	top: 1.5em;
 	text-align: right;
@@ -268,8 +268,12 @@ p:has(> .lk) {
 }
 
 em {
-	font-style: normal;
-	color: #2d4e5e 
+	font-style: italic;
+}
+
+/* film synopses in the media portfolio */
+.film em {
+	color: #2d4e5e;
 }
 
 strong {
