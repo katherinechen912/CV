@@ -33,7 +33,7 @@ __Texas A&M University, Doctor of Philosophy in Visual Computing and Interactive
 `2024–2026`
 __Arizona State University, Master of Science in Media Arts and Sciences__
 
-> Graduate Research Assistant, The Imaging Lyceum (2024–2025); Advisor: Prof. Suren Jayasuriya
+> Graduate Research Assistant, The Imaging Lyceum (2024–2025); Advisor: Dr. Suren Jayasuriya
 
 `2015–2019`
 __DePaul University, Master of Fine Arts in Film__
@@ -90,10 +90,9 @@ __Film & Broadcast Media__
 ### PhD
 `2026`
 __Extended Abstract (Poster), IEEE VR 2027__ Under Review
-> Title withheld during anonymous review.
 
 __The Expanded Piano — Audio Augmented Reality__
-> Studied how audiences experience an augmented piano installation, using questionnaires and interviews.
+> Designed and ran the user study of how audiences experience an augmented piano installation.
 
 `2026–`
 __Virtual Human Assistants in Augmented Reality (working title)__ Ongoing
