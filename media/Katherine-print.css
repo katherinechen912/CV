@@ -215,7 +215,8 @@ a:active {
 }
 
 #webaddress {
-	margin-top: 1em;
+	margin-top: 2em; /* air between name, links and first section */
+	margin-bottom: 2.4em;
 	text-align: center; /* full width, so the last links are not cut off on paper */
 	color: #aaa;
 	font-family: Menlo,monospace,sans-serif;
