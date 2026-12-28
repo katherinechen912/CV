@@ -72,7 +72,7 @@ __Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
 
 > Led work in the Metaverse Lab, helping clients explore metaverse and Web3 applications.
 
-> [[Forum Video](https://www.youtube.com/watch?v=tYXD7bBrYoo)] [[CIIE Video](https://www.youtube.com/watch?v=14wZR4ljDUU)] [[Metaverse Lab Video](https://www.youtube.com/watch?v=9xlxTSSj10c)]
+> <span class="inline-links">[Forum Video](https://www.youtube.com/watch?v=tYXD7bBrYoo) [CIIE Video](https://www.youtube.com/watch?v=14wZR4ljDUU) [Metaverse Lab Video](https://www.youtube.com/watch?v=9xlxTSSj10c)</span>
 
 `2020-2021`
 __Y-Platform (Multi-channel network)__ Producer
@@ -143,13 +143,13 @@ __Auteur Theory and Cinematic Styles Analysis__
 
 ## Film & Real-Time Cinematics
 `2026`
-__SANDFALL__ [[Video Preview](https://www.youtube.com/watch?v=ogijNfODH20)]
+__SANDFALL__ <span class="links">[Video Preview](https://www.youtube.com/watch?v=ogijNfODH20)</span>
 > A sci-fi CG short driven by motion capture. Performances were captured with 44 Vicon Vantage 5 cameras, retargeted to MetaHuman characters in MotionBuilder, and edited in Unreal Engine 5 Sequencer.
 
-__Echoes of Osaka__ [[Video Preview](https://www.youtube.com/watch?v=CiP7bFPu6ow)]
+__Echoes of Osaka__ <span class="links">[Video Preview](https://www.youtube.com/watch?v=CiP7bFPu6ow)</span>
 > A real-time 3D cinematic short film utilizing Unreal Engine 5 to explore spatial storytelling and real-time rendering workflows.
 
-__Dust in the Wind__ [[Video Preview](https://vimeo.com/421269223?fl=pl&fe=sh)]
+__Dust in the Wind__ <span class="links">[Video Preview](https://vimeo.com/421269223?fl=pl&fe=sh)</span>
 `2020`
 > Official Selections: Orlando International Film Fest, etc. (9 in total)
 >
@@ -157,13 +157,13 @@ __Dust in the Wind__ [[Video Preview](https://vimeo.com/421269223?fl=pl&fe=sh)]
 >
 > Award Winner: Tripvill International, Independent-Star Munich
 
-__Bury__ [[Video Preview](https://youtu.be/vQkkPUOiRms)]
+__Bury__ <span class="links">[Video Preview](https://youtu.be/vQkkPUOiRms)</span>
 `2019`
 > Official Selections: Rolling Ideas, Reel East Texas, etc. (4 in total)
 >
 > Finalist: Rome Prisma Film Awards
 
-__Promise Me__ [[Video Preview](https://youtu.be/VDJEbO3byPg)]
+__Promise Me__ <span class="links">[Video Preview](https://youtu.be/VDJEbO3byPg)</span>
 `2019`
 > Official Selections: San Francisco Short, etc. (7 in total)
 >
@@ -171,7 +171,7 @@ __Promise Me__ [[Video Preview](https://youtu.be/VDJEbO3byPg)]
 >
 > Award Winner: Falcon International Film Fest
 
-__Memories__ [[Video Preview](https://youtu.be/W8IQD60tcD8)]
+__Memories__ <span class="links">[Video Preview](https://youtu.be/W8IQD60tcD8)</span>
 `2018`
 > Official Selections: Vegas Cinefest International Fest, etc. (6 in total)
 >
@@ -179,7 +179,7 @@ __Memories__ [[Video Preview](https://youtu.be/W8IQD60tcD8)]
 >
 > Award Winner: Feel The Reel International Film Fest
 
-__The Sword in Qin__ [[Video Preview](https://youtu.be/FnCVFK1JDrY)]
+__The Sword in Qin__ <span class="links">[Video Preview](https://youtu.be/FnCVFK1JDrY)</span>
 `2018`
 > Official Selections: Bharat International Film Fest, etc. (6 in total)
 >
@@ -189,19 +189,19 @@ __The Sword in Qin__ [[Video Preview](https://youtu.be/FnCVFK1JDrY)]
 
 ## Interactive Installations
 `2025`
-__Ephemeral Echoes__ [[Video Preview](https://youtu.be/2Pf54LgHnb4)]
+__Ephemeral Echoes__ <span class="links">[Video Preview](https://youtu.be/2Pf54LgHnb4)</span>
 > A four-window installation that visualizes the dissolution of bodily presence into a marine environment using depth tracking.
 
-__Algorithmic Gestures__ [[Video Preview](https://drive.google.com/file/d/1Wj_yQbdlreY6UIXIAZx-3mc4NTM_-Ebe/view?usp=sharing)]
+__Algorithmic Gestures__ <span class="links">[Video Preview](https://drive.google.com/file/d/1Wj_yQbdlreY6UIXIAZx-3mc4NTM_-Ebe/view?usp=sharing)</span>
 > Uses MediaPipe hand-tracking to turn gestures into real-time algorithmic commands that transform geometric structures.
 
-__Liminal Tide__ [[Video Preview](https://youtu.be/cy5F9fe7duc)] [[Video Preview](https://youtu.be/iqhb3da50f8 )]
+__Liminal Tide__ <span class="links">[Video 1](https://youtu.be/cy5F9fe7duc) [Video 2](https://youtu.be/iqhb3da50f8)</span>
 > A four-window generative installation where Leap Motion hand-tracking controls fluid simulations of ocean cycles.
 
-__Air Guitar / Air Keyboard__ [[Video Preview](https://youtu.be/Rw6ZR6ZK55Q)] [[Video Preview](https://youtu.be/QVzv-YkX280)]
+__Air Guitar / Air Keyboard__ <span class="links">[Video 1](https://youtu.be/Rw6ZR6ZK55Q) [Video 2](https://youtu.be/QVzv-YkX280)</span>
 > A performance system using MediaPipe and Unity 3D to translate hand gestures into virtual guitar/Keyboard sounds and visuals.
 
-__Embodied Fields__ [[Video Preview](https://youtu.be/aey0_m2SF8w)]
+__Embodied Fields__ <span class="links">[Video Preview](https://youtu.be/aey0_m2SF8w)</span>
 > A live A/V system using MediaPipe full-body tracking to map a performer's motion to sound synthesis and a 3D avatar.
 
 ## Audiovisual Systems
@@ -210,44 +210,44 @@ __Toccata__ Upcoming, February 2027
 > Immersive dome visuals, timed to the music, for a live solo marimba performance of Anna Ignatowicz-Glińska's composition, shown on the LED dome of the Omni Theater, Fort Worth.
 
 `2025`
-__Audiovisual Cosmic Journeys__ [[Video Preview](https://youtu.be/5PhFuaXQtzA)] [[Video Preview](https://youtu.be/ECBigNrOKN8)]
+__Audiovisual Cosmic Journeys__ <span class="links">[Video 1](https://youtu.be/5PhFuaXQtzA) [Video 2](https://youtu.be/ECBigNrOKN8)</span>
 > An 11-minute real-time A/V performance in TouchDesigner translating MIDI/audio into generative space-inspired visuals.
 
 ## Generative Arts
 `2025`
-__Surge__ [[Video Preview](https://youtu.be/I9BRMQ53z5I)]
+__Surge__ <span class="links">[Video Preview](https://youtu.be/I9BRMQ53z5I)</span>
 > A GLSL-based fluid simulation in TouchDesigner visualizing the continuous transformation of virtual matter driven by turbulence.
 
-__Luminous Currents__ [[Video Preview](https://drive.google.com/file/d/1QCz0DjQ5DUXM7I83V-B0B64dfizxx_3s/view?usp=sharing)]
+__Luminous Currents__ <span class="links">[Video Preview](https://drive.google.com/file/d/1QCz0DjQ5DUXM7I83V-B0B64dfizxx_3s/view?usp=sharing)</span>
 > A real-time fluid simulation exploring the behavior of digital energy as it flows, collides, and dissolves in a feedback field.
 
-__Transient Plexus__ [[Video Preview](https://youtu.be/1bCLEZgFL5M)]
+__Transient Plexus__ <span class="links">[Video Preview](https://youtu.be/1bCLEZgFL5M)</span>
 > A generative visualization of fleeting connection, where particles weave transient networks that appear, fracture, and fade.
 
-__The Garden__ [[Video Preview](https://youtu.be/O3RlPe0IDlc)]
+__The Garden__ <span class="links">[Video Preview](https://youtu.be/O3RlPe0IDlc)</span>
 > A generative point-cloud environment that constructs an ever-evolving digital ecosystem of light and motion.
 
-__Reconstruction Series__ [[Video Preview](https://youtu.be/L4G0k_DmhNU)] [[Video Preview](https://youtu.be/Jz_ASvKmbbw)] [[Video Preview](https://youtu.be/5Dw_YgRYyxM)]
+__Reconstruction Series__ <span class="links">[Video 1](https://youtu.be/L4G0k_DmhNU) [Video 2](https://youtu.be/Jz_ASvKmbbw) [Video 3](https://youtu.be/5Dw_YgRYyxM)</span>
 > Reconstructs real environments (like a forest) into fragmented digital terrains using 3D scanning and point clouds.
 
 ## iOS & Mobile Development
 `2026` 
-__iDine__ [[Video Preview](https://youtube.com/shorts/RWs7RjxzRqs?feature=share)] [[Source Code](https://github.com/katherinechen912/iDine)]
+__iDine__ <span class="links">[Video Preview](https://youtube.com/shorts/RWs7RjxzRqs?feature=share) [Source Code](https://github.com/katherinechen912/iDine)</span>
 > A modern iOS food ordering application built entirely with SwiftUI. Engineered a real-time global theme manager, bilingual localization (English/Chinese) via decodable JSON, and optimized state management. Designed a sophisticated Glassmorphism UI featuring custom boot animations and translucent components.
 
-__Lycan__ [[Video Preview](https://youtu.be/FbAEFSmrZUQ)] [[Source Code](https://github.com/katherinechen912/Lycan)]
+__Lycan__ <span class="links">[Video Preview](https://youtu.be/FbAEFSmrZUQ) [Source Code](https://github.com/katherinechen912/Lycan)</span>
 > An in-person multiplayer companion app (Swift / SwiftUI) for the classic social deduction game, Werewolf. Players join a nearby game with a 4-digit room code. Engineered peer-to-peer state synchronization with MultipeerConnectivity that sends each role only to its player and keeps game phases and live voting in sync across iPhones and iPads, with no server.
 
-__Patient 23__ [[Video Preview](https://youtu.be/blBuZpgeTR4)] [[Source Code](https://github.com/katherinechen912/Patient-23)]
+__Patient 23__ <span class="links">[Video Preview](https://youtu.be/blBuZpgeTR4) [Source Code](https://github.com/katherinechen912/Patient-23)</span>
 > A narrative-driven psychological thriller (Swift / SpriteKit) inspired by the atmospheric tension of Silent Hill and Rusty Lake. Completed the core gameplay loop and puzzle mechanics, currently migrating to the Godot engine to achieve advanced 2D visual fidelity and multi-platform capabilities.
 
 ## Games & Web Applications
 `2026`
-__Combat Arena: Survivors__ [[Play Live](https://katherinechan912.itch.io/combat-arena-survivors)] [[Source Code](https://github.com/katherinechen912/Combat-Arena--Survivors)]
+__Combat Arena: Survivors__ <span class="links">[Play Live](https://katherinechan912.itch.io/combat-arena-survivors) [Source Code](https://github.com/katherinechen912/Combat-Arena--Survivors)</span>
 > A fast-paced 2D Survivors-like arena action game developed in Godot 4. Engineered a custom exponential XP curve for late-game balancing, an animation state machine, auto-attack targeting, and designed a custom retro-cyberpunk UI/HUD.
 
 `2025` 
-__MovieBot__ [[Live Demo](https://moviebot-plus.streamlit.app/)] [[Video Preview](https://drive.google.com/file/d/1A2DTiE2tXMLmaDVR5RnXrETQrA1JKU1H/view?usp=sharing)]
+__MovieBot__ <span class="links">[Live Demo](https://moviebot-plus.streamlit.app/) [Video Preview](https://drive.google.com/file/d/1A2DTiE2tXMLmaDVR5RnXrETQrA1JKU1H/view?usp=sharing)</span>
 > A multimodal chatbot built with Streamlit. Integrates IMDb data for intelligent film recommendations, nltk for natural language processing and sentiment analysis of movie reviews, and OpenCV for visual data processing.
 
 ## Technical Skills
