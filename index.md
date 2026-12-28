@@ -40,14 +40,12 @@ __DePaul University, Master of Fine Arts in Film__
 
 > GPA 3.79/4; MBA coursework: Operations Management, Marketing 
 
-`2013–2015`
+`2011–2015`
 __Hong Kong Baptist University, Bachelor of Cinema and Television__
 
-> Relevant Coursework: Mass Communication; Media Research Methods
+> Transferred from Teaching English as a Second Language in 2013
 
-`2011–2013`
-__Hong Kong Baptist University, Teaching English as a Second Language__
-> (Transferred)
+> Relevant Coursework: Mass Communication; Media Research Methods
 
 ## Employment
 `2026–`
