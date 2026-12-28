@@ -88,17 +88,9 @@ __Y-Platform (Multi-channel network)__ Producer
 __Homy Casa, Inc.__ Project Coordinator, Photographer (Part-Time)
 > Liaised between Chinese factories and US B2B clients including Amazon, Walmart, and Wayfair; supported sales with market analysis, product videos, and catalogs.
 
-`2016`
-__Stagecoach Entertainment__ Script Reader, Internship
-> Analyzed scripts and wrote coverage.
-
-`2015`
-__Phoenix Satellite Television__ Documentary Director, Internship
-> Directed and edited documentaries.
-
-`2014`
-__Xiamen Television Station__ News Director, Internship
-> Produced news content from ideation to broadcast.
+`2014-2016`
+__Film & TV Internships__
+> Script Reader, Stagecoach Entertainment (Los Angeles); Documentary Director, Phoenix Satellite Television (Beijing); News Director, Xiamen Television Station.
 
 ## Research Experience
 ### PhD
@@ -114,7 +106,7 @@ __Virtual Human Assistants in Augmented Reality (working title)__ Ongoing
 > Animating LLM-powered conversational virtual humans in Unity for a user study on Meta Quest.
 
 `2026`
-__Close-Up Detail in 3D Gaussian Splatting — Deep Learning Course Project__
+__Balancing Close-Up Detail and Scene Quality in 3D Gaussian Splatting__
 > Studied how adding close-up photos to a 3D Gaussian Splatting capture affects the rest of the scene, and compared anti-aliasing and supersampling as remedies. Experiments used gsplat (PyTorch) with Unreal Engine renders and real photo sets.
 
 `2024–`
