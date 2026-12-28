@@ -1,4 +1,20 @@
 @font-face {
+  font-family: "CV Sans"; /* a Latin subset of Source Sans 3, SIL Open Font License */
+  src: url("CVSans-latin.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CV Sans";
+  src: url("CVSans-Italic-latin.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Montserrat Web";
   src: url("Montserrat-latin.woff2") format("woff2");
   font-weight: 100 900;
@@ -61,10 +77,10 @@ table {
 
 body {
 	font: normal normal 400;
-	font-size: 7.9pt; /* the size the CV always printed at (4 pages) */
-	line-height: 1.5em;
+	font-size: 9.2pt; /* 4 pages */
+	line-height: 1.36em;
 	/*also written as...  font: normal normal 400 100%/1.5em;*/
-	font-family: Verdana,sans-serif;
+	font-family: "CV Sans",Verdana,sans-serif;
 }
 
 p {
@@ -84,8 +100,8 @@ blockquote {
 
 code {
 	font: normal normal;
-	font-size: 80%;
-	font-family: Menlo,monospace,sans-serif;
+	font-size: 92%;
+	font-family: "CV Sans",Verdana,sans-serif;
 	color: #888;
 }
 
@@ -128,7 +144,7 @@ li ul {
 
 h1,h2,h3,h4 {
 	font-weight: 400;
-	font-family: Cousine,Verdana,sans-serif;
+	font-family: "CV Sans",Verdana,sans-serif;
 	width: 65%;
 }
 
@@ -172,8 +188,8 @@ h2 {
 	color: #a00;
 	margin-top: 0;
 	position: relative;
-	line-height: calc(1.5em / 1.1); /* same line box as body text */
-	top: calc(1.5em / 1.1);
+	line-height: calc(1.36em / 1.1); /* same line box as body text */
+	top: calc(1.36em / 1.1);
 	text-align: right;
 	width: 18%;
 	break-after: avoid; /* keep the heading with its first entry */
@@ -182,10 +198,10 @@ h2 {
 
 h3 {
 	font-size: 1em;
-	line-height: 1.5em;
+	line-height: 1.36em;
 	color: #777; /* gray, one level below the red headings */
 	position: relative;
-	top: 1.5em;
+	top: 1.36em;
 	text-align: right;
 	width: 18%;
 	break-after: avoid; /* keep the heading with its first entry */
@@ -224,31 +240,21 @@ a:active {
 }
 
 #webaddress {
-	margin-top: 2em; /* air between name, links and first section */
-	margin-bottom: 2.4em;
+	margin-top: 1.6em; /* air between name, links and first section */
+	margin-bottom: 1.9em;
 	text-align: left;
 	margin-left: 28%;
 	white-space: nowrap;
-	word-spacing: -0.42em; /* tighter gaps around the bars only */
 	color: #aaa;
-	font-family: Menlo,monospace,sans-serif;
-	font-size: 7pt; /* six links fit on one line from the body column to the right margin */
-}
-
-#webaddress a {
-	word-spacing: -0.12em;
-}
-
-.sub ~ #webaddress a {
-	word-spacing: normal;
+	font-family: "CV Sans",Verdana,sans-serif;
+	font-size: 9pt; /* six links fit on one line from the body column to the right margin */
 }
 
 .sub ~ #webaddress {
 	text-align: center;
 	margin-left: 0;
 	white-space: normal;
-	word-spacing: normal;
-	font-size: 7.6pt;
+	font-size: 9pt;
 }
 
 /* links sit at the right end of the title line */
@@ -277,7 +283,7 @@ em {
 }
 
 strong {
-	font-weight: bold;
+	font-weight: 600;
 }
 
 #ghbutton {
@@ -297,7 +303,7 @@ p:has(+ blockquote) {
 /* a heading that needs two lines hangs down beside its first entry
    instead of pushing the entry down */
 h2:not(.mp) {
-	height: calc(1.5em / 1.1);
+	height: calc(1.36em / 1.1);
 }
 
 blockquote {
