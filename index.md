@@ -58,7 +58,7 @@ __The Imaging Lyceum, Arizona State University__ Graduate Research Assistant
 
 `2023–2024`
 __Yalong International__ Senior Manager, Mobile Game Distribution
-> Led Bilibili and Douyin distribution for hit games, including Sword of Justice and A Mortal's Journey.
+> Led Bilibili and Douyin distribution for hits including Sword of Justice and Moonlight Blade Mobile.
 
 `2021–2023`
 __Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
