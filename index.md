@@ -20,7 +20,7 @@ title: Yujun/Katherine Chen's CV
 </div>
 
 ## Research Interests
->  Human-Centered Real-Time Systems; Embodied & Movement-Based Interaction, Ambient Sensing & Somaesthetic Design; Generative Art, Audiovisual Systems & Virtual Production
+>  Human-Computer Interaction; Multimodal Interaction; Human-Centered Real-Time Systems; Embodied & Movement-Based Interaction, Ambient Sensing & Somaesthetic Design; Generative Art, Audiovisual Systems & Virtual Production
   
 ## Education
 `2026–`
@@ -48,7 +48,7 @@ __Hong Kong Baptist University, Bachelor of Cinema and Television__
 ## Employment
 `2026–`
 __Texas A&M University__ Graduate Research Assistant
-> Conducting VR/AR research on conversational virtual humans with Dr. Sabarish V. Babu.
+> Conducting HCI research in VR/AR on conversational virtual humans with Dr. Sabarish V. Babu.
 
 > Creating immersive visuals for a live LED dome performance with Dr. Jinsil Hwaryoung Seo.
 
@@ -94,7 +94,7 @@ __The Expanded Piano — Audio Augmented Reality__
 
 `2026–`
 __Virtual Human Assistants in Augmented Reality (working title)__ Ongoing
-> Building the animation set (idle, listening, thinking, talking) for LLM-powered conversational virtual humans, shown in passthrough AR in Unity on Meta Quest for a user study.
+> Building the animation set (idle, listening, thinking, talking) for LLM-powered multimodal conversational virtual humans, shown in passthrough AR in Unity on Meta Quest for a user study.
 
 `2026`
 __Balancing Close-Up Detail and Scene Quality in 3D Gaussian Splatting__
