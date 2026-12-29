@@ -48,17 +48,17 @@ __Hong Kong Baptist University, Bachelor of Cinema and Television__
 ## Employment
 `2026–`
 __Texas A&M University__ Graduate Research Assistant
-> Conducting XR (VR/AR) research with Dr. Sabarish V. Babu.
+> Conducting VR/AR research on conversational virtual humans with Dr. Sabarish V. Babu.
 
-> Creating TouchDesigner visuals for an LED dome project with Dr. Jinsil Hwaryoung Seo.
+> Creating immersive visuals for a live LED dome performance with Dr. Jinsil Hwaryoung Seo.
 
 `2024–2025`
 __The Imaging Lyceum, Arizona State University__ Graduate Research Assistant
-> Developed visual computing curriculum materials, usable demos, and instructional videos to support NSF-funded IUSE projects.
+> Created course materials, working demos, and instructional videos for NSF-funded visual computing education projects in Dr. Suren Jayasuriya's computational imaging and computer vision lab.
 
 `2023–2024`
 __Yalong International__ Senior Manager, Mobile Game Distribution
-> Led game distribution projects on platforms like Bilibili and TikTok, refining strategy around user needs and industry trends.
+> Led Bilibili and Douyin distribution for hit games, including Sword of Justice and A Mortal's Journey.
 
 `2021–2023`
 __Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
@@ -90,11 +90,11 @@ __Film & Broadcast Media__
 __Extended Abstract (Poster), IEEE VR 2027__ Under Review
 
 __The Expanded Piano — Audio Augmented Reality__
-> Designed and ran the user study of how audiences experience an augmented piano installation.
+> Designed the questionnaires and interview guide, ran on-site sessions, and conducted the interviews for a user study, with about 50 participants, of an audio augmented reality piano installation.
 
 `2026–`
 __Virtual Human Assistants in Augmented Reality (working title)__ Ongoing
-> Animating LLM-powered conversational virtual humans in Unity for a user study on Meta Quest.
+> Building the animation set (idle, listening, thinking, talking) for LLM-powered conversational virtual humans, shown in passthrough AR in Unity on Meta Quest for a user study.
 
 `2026`
 __Balancing Close-Up Detail and Scene Quality in 3D Gaussian Splatting__
@@ -108,7 +108,7 @@ __Audiovisual Cosmic Journeys — Sound-Driven Generative Performance__
 > Investigated how audio-visual mappings (TouchDesigner, MIDI) shape perceptual focus and affect; developed a testbed for studying mapping grammar and performer agency.
 
 __Interactive Dimensions — Gesture Semantics Across Sensors__
-> Conducted a comparative Research-through-Design (RtD) study analyzing how different motion sensors (Kinect, Leap Motion, MediaPipe) reconfigure gesture semantics and authorship.
+> A comparative Research-through-Design study of how three tracking methods (Kinect depth sensing, Leap Motion infrared hand tracking, MediaPipe camera tracking) change gesture interaction.
 
 __Garden / Flora (in progress) — Ambient Sensing as Legible Co-Author__
 > Developing a responsive environment (Arduino/Raspberry Pi sensors) to explore design patterns for legible, collaborative ambient sensing in ecological visualization.
@@ -139,10 +139,10 @@ __Auteur Theory and Cinematic Styles Analysis__
 ## Film & Real-Time Cinematics
 `2026`
 __SANDFALL__ <span class="lk">[[Video Preview](https://www.youtube.com/watch?v=ogijNfODH20)]</span>
-> A sci-fi CG short driven by motion capture. Performances were captured with 44 Vicon Vantage 5 cameras, retargeted to MetaHuman characters in MotionBuilder, and edited in Unreal Engine 5 Sequencer.
+> A motion-capture short film: a two-actor sword fight captured in 10 takes on a 44-camera Vicon Vantage 5 system, retargeted to MetaHuman characters in MotionBuilder, and edited in Unreal Engine 5 Sequencer.
 
 __Echoes of Osaka__ <span class="lk">[[Video Preview](https://www.youtube.com/watch?v=CiP7bFPu6ow)]</span>
-> A real-time 3D cinematic short film utilizing Unreal Engine 5 to explore spatial storytelling and real-time rendering workflows.
+> A real-time cinematic short built in Blender and Unreal Engine 5, exploring spatial storytelling and real-time rendering workflows.
 
 __Dust in the Wind__ <span class="lk">[[Video Preview](https://vimeo.com/421269223?fl=pl&fe=sh)]</span>
 `2020`
@@ -231,7 +231,7 @@ __iDine__ <span class="lk">[[Video Preview](https://youtube.com/shorts/RWs7RjxzR
 > An iOS food-ordering app built in SwiftUI, with switchable themes, a bilingual interface, and custom boot animations.
 
 __Lycan__ <span class="lk">[[Video Preview](https://youtu.be/FbAEFSmrZUQ)] [[Source Code](https://github.com/katherinechen912/Lycan)]</span>
-> A SwiftUI companion app for in-person Werewolf games. Nearby iPhones and iPads join with a room code, and roles, phases, and votes stay in sync over MultipeerConnectivity, with no server.
+> An iOS moderator app (SwiftUI) for in-person Werewolf games: phones in the same room discover each other and join one game over MultipeerConnectivity with no server; supports up to 12 players.
 
 __Patient 23__ <span class="lk">[[Video Preview](https://youtu.be/blBuZpgeTR4)] [[Source Code](https://github.com/katherinechen912/Patient-23)]</span>
 > A psychological thriller puzzle game (Swift / SpriteKit) with a complete core gameplay loop, now being ported to Godot.
