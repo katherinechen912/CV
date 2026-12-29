@@ -202,7 +202,7 @@ __Embodied Fields__ <span class="lk">[[Video Preview](https://youtu.be/aey0_m2SF
 ## Audiovisual Systems
 `2027`
 __Toccata__ Upcoming, February 2027
-> Immersive dome visuals, timed to the music, for a live solo marimba performance by Lynn Vartan, shown on the LED dome of the Omni Theater, Fort Worth.
+> Immersive dome visuals, timed to the music, for a live solo marimba performance by Dr. Lynn Vartan, shown on the LED dome of the Omni Theater, Fort Worth.
 
 `2025`
 __Audiovisual Cosmic Journeys__ <span class="lk">[[Video Preview](https://youtu.be/5PhFuaXQtzA)] [[Video Preview](https://youtu.be/ECBigNrOKN8)]</span>
