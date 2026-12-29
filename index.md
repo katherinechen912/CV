@@ -34,7 +34,7 @@ __Arizona State University, Master of Science in Media Arts and Sciences__
 > Advisor: Dr. Suren Jayasuriya
 
 `2015–2019`
-__DePaul University, Master of Fine Arts in Film Production__
+__DePaul University, Master of Fine Arts in Cinema, Producing Concentration__
 
 > GPA 3.79/4; MBA coursework: Operations Management, Marketing 
 
@@ -62,7 +62,7 @@ __Yalong International__ Senior Manager, Mobile Game Distribution
 
 `2021–2023`
 __Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
-> Led video projects for clients including Shiseido, Dow, and Dior.
+> Led video projects for clients including Shiseido, Dow, Dior, IKEA, and Coach.
 
 > Directed forum and event productions, including the Smart Customer Service Experience Innovation Forum and the China International Import Expo (CIIE).
 
@@ -98,11 +98,11 @@ __Virtual Human Assistants in Augmented Reality (working title)__ Ongoing
 
 `2026`
 __Balancing Close-Up Detail and Scene Quality in 3D Gaussian Splatting__
-> Studied how adding close-up photos to a 3D Gaussian Splatting capture affects the rest of the scene, and compared anti-aliasing and supersampling as remedies. Experiments used gsplat (PyTorch) with Unreal Engine renders and real photo sets.
+> Studied how adding close-up photos of a character's eyes to a 3D Gaussian Splatting capture affects the rest of the scene, and compared anti-aliasing and supersampling as remedies. Experiments used gsplat (PyTorch) with Unreal Engine renders and real photo sets.
 
 `2024–`
 __Ephemeral Echoes — Embodied Ecological Visualization__
-> Studied gesture-driven interaction with generative point clouds captured by depth cameras (Kinect/RealSense).
+> Studied gesture-driven interaction with point clouds captured by depth cameras (Kinect/RealSense), shown as a four-window installation that turns visitors' silhouettes into drifting particles.
 
 __Audiovisual Cosmic Journeys — Sound-Driven Generative Performance__
 > Investigated how audio-visual mappings (TouchDesigner, MIDI) shape perceptual focus and affect; developed a testbed for studying mapping grammar and performer agency.
@@ -133,18 +133,22 @@ __Copyright Awareness and Media Download Behavior among Students in China__
 
 `2014`
 __Auteur Theory and Cinematic Styles Analysis__
-> Applied qualitative methodologies to analyze auteur theory, comparing the cinematic styles of Bergman, Bresson, and Billy Wilder.
+> Applied qualitative methods to analyze auteur theory, comparing the styles of Bergman, Bresson, and Billy Wilder.
 > Analyzed the narrative function of color in Zhang Yimou’s *Red Sorghum*.
 
 ## Film & Real-Time Cinematics
 `2026`
 __SANDFALL__ <span class="lk">[[Video Preview](https://www.youtube.com/watch?v=ogijNfODH20)]</span>
-> A motion-capture short film: a two-actor sword fight captured in 10 takes on a 44-camera Vicon Vantage 5 system, retargeted to MetaHuman characters in MotionBuilder, and edited in Unreal Engine 5 Sequencer.
+> A motion-capture sci-fi short film made in Unreal Engine 5.7: its final sword fight between two actors was captured in 10 takes on a 44-camera Vicon Vantage 5 system, retargeted to MetaHuman characters in MotionBuilder, and edited in Sequencer.
 
 __Echoes of Osaka__ <span class="lk">[[Video Preview](https://www.youtube.com/watch?v=CiP7bFPu6ow)]</span>
-> A real-time cinematic short built in Blender and Unreal Engine 5, exploring spatial storytelling and real-time rendering workflows.
+> A real-time cinematic short built in Blender and Unreal Engine 5, exploring spatial storytelling.
 
-__Dust in the Wind__ <span class="lk">[[Video Preview](https://vimeo.com/421269223?fl=pl&fe=sh)]</span>
+__Short Films: 53 Festival Selections and Awards__ Director, Producer <span class="lk">[[Showreel](https://youtu.be/_PlfM061eK0)]</span>
+`2016–2020`
+> 7 awards, 9 finalist and semi-finalist placements, and 37 official selections at international film festivals across 8 short films: the five below, and *Corporeal*, *Evelyn*, and *And Now Makes Three*.
+
+__Dust in the Wind__ Director, Producer, Writer, Editor <span class="lk">[[Video Preview](https://vimeo.com/421269223?fl=pl&fe=sh)]</span>
 `2020`
 > Official Selections: Orlando International Film Fest, etc. (9 in total)
 >
@@ -152,13 +156,13 @@ __Dust in the Wind__ <span class="lk">[[Video Preview](https://vimeo.com/4212692
 >
 > Award Winner: Tripvill International, Independent-Star Munich
 
-__Bury__ <span class="lk">[[Video Preview](https://youtu.be/vQkkPUOiRms)]</span>
+__Bury__ Producer, Sound Editor <span class="lk">[[Video Preview](https://youtu.be/vQkkPUOiRms)]</span>
 `2019`
 > Official Selections: Rolling Ideas, Reel East Texas, etc. (4 in total)
 >
 > Finalist: Rome Prisma Film Awards
 
-__Promise Me__ <span class="lk">[[Video Preview](https://youtu.be/VDJEbO3byPg)]</span>
+__Promise Me__ Producer <span class="lk">[[Video Preview](https://youtu.be/VDJEbO3byPg)]</span>
 `2019`
 > Official Selections: San Francisco Short, etc. (7 in total)
 >
@@ -166,7 +170,7 @@ __Promise Me__ <span class="lk">[[Video Preview](https://youtu.be/VDJEbO3byPg)]<
 >
 > Award Winner: Falcon International Film Fest
 
-__Memories__ <span class="lk">[[Video Preview](https://youtu.be/W8IQD60tcD8)]</span>
+__Memories__ Producer <span class="lk">[[Video Preview](https://youtu.be/W8IQD60tcD8)]</span>
 `2018`
 > Official Selections: Vegas Cinefest International Fest, etc. (6 in total)
 >
@@ -174,7 +178,7 @@ __Memories__ <span class="lk">[[Video Preview](https://youtu.be/W8IQD60tcD8)]</s
 >
 > Award Winner: Feel The Reel International Film Fest
 
-__The Sword in Qin__ <span class="lk">[[Video Preview](https://youtu.be/FnCVFK1JDrY)]</span>
+__The Sword in Qin__ Producer, Sound Editor <span class="lk">[[Video Preview](https://youtu.be/FnCVFK1JDrY)]</span>
 `2017`
 > Official Selections: Bharat International Film Fest, etc. (6 in total)
 >
@@ -185,56 +189,56 @@ __The Sword in Qin__ <span class="lk">[[Video Preview](https://youtu.be/FnCVFK1J
 ## Interactive Installations
 `2025`
 __Ephemeral Echoes__ <span class="lk">[[Video Preview](https://youtu.be/2Pf54LgHnb4)]</span>
-> A four-window installation that visualizes the dissolution of bodily presence into a marine environment using depth tracking.
+> A four-window installation that uses depth tracking and point-cloud dispersion to turn visitors' silhouettes into drifting particles; the windows show presence, trace, memory, and disappearance.
 
 __Algorithmic Gestures__ <span class="lk">[[Video Preview](https://drive.google.com/file/d/1Wj_yQbdlreY6UIXIAZx-3mc4NTM_-Ebe/view?usp=sharing)]</span>
-> Uses MediaPipe hand-tracking to turn gestures into real-time algorithmic commands that transform geometric structures.
+> Uses MediaPipe hand tracking so that each gesture acts as a rule that scales, rotates, or transforms geometric structures in real time, with visuals drawing on Bauhaus and Deconstructivist geometry.
 
 __Liminal Tide__ <span class="lk">[[Video Preview](https://youtu.be/cy5F9fe7duc)] [[Video Preview](https://youtu.be/iqhb3da50f8 )]</span>
-> A four-window generative installation where Leap Motion hand-tracking controls fluid simulations of ocean cycles.
+> A four-window generative installation where Leap Motion hand tracking steers ocean-like fluid simulations in four scenes: Sea's First Breath, Echoes Slowly Fade, Tide Weeps Deep, Drift in Gray.
 
 __Air Guitar / Air Keyboard__ <span class="lk">[[Video Preview](https://youtu.be/Rw6ZR6ZK55Q)] [[Video Preview](https://youtu.be/QVzv-YkX280)]</span>
-> A performance system using MediaPipe and Unity 3D to translate hand gestures into virtual guitar/Keyboard sounds and visuals.
+> A performance system combining MediaPipe hand tracking, Max/MSP/Jitter, and Unity: hand motion produces MIDI signals that drive guitar, piano, flute, percussion, and choir sounds.
 
 __Embodied Fields__ <span class="lk">[[Video Preview](https://youtu.be/aey0_m2SF8w)]</span>
-> A live audiovisual system using MediaPipe full-body tracking to map a performer's motion to sound synthesis and a 3D avatar.
+> A live audiovisual performance using MediaPipe full-body tracking, Max/MSP/Jitter, and Unity, with TouchOSC accelerometer data for rhythm; the performer's body and a 3D avatar move in sync.
 
 ## Audiovisual Systems
 `2027`
 __Toccata__ Upcoming, February 2027
-> Immersive dome visuals, timed to the music, for a live solo marimba performance by Dr. Lynn Vartan, shown on the LED dome of the Omni Theater, Fort Worth.
+> Immersive dome visuals, timed to the music, for a live performance of Anna Ignatowicz-Glińska's marimba solo *Toccata* by Dr. Lynn Vartan on the LED dome of the Omni Theater, Fort Worth.
 
 `2025`
 __Audiovisual Cosmic Journeys__ <span class="lk">[[Video Preview](https://youtu.be/5PhFuaXQtzA)] [[Video Preview](https://youtu.be/ECBigNrOKN8)]</span>
-> An 11-minute real-time audiovisual performance in TouchDesigner translating MIDI/audio into generative space-inspired visuals.
+> An 11-minute real-time performance in TouchDesigner that turns MIDI and live audio into space-inspired visuals, using audio-reactive particles, PBR displacement, and point clouds.
 
 ## Generative Arts
 `2025`
 __Surge__ <span class="lk">[[Video Preview](https://youtu.be/I9BRMQ53z5I)]</span>
-> A GLSL-based fluid simulation in TouchDesigner visualizing the continuous transformation of virtual matter driven by turbulence.
+> A visual experiment built on a GLSL fluid simulation in TouchDesigner, in which streams of color, heat, and light move through pressure, advection, and velocity mapping.
 
 __Luminous Currents__ <span class="lk">[[Video Preview](https://drive.google.com/file/d/1QCz0DjQ5DUXM7I83V-B0B64dfizxx_3s/view?usp=sharing)]</span>
-> A real-time fluid simulation exploring the behavior of digital energy as it flows, collides, and dissolves in a feedback field.
+> A real-time fluid simulation in a feedback field, where digital matter flows, collides, and fades.
 
 __Transient Plexus__ <span class="lk">[[Video Preview](https://youtu.be/1bCLEZgFL5M)]</span>
-> A generative visualization of fleeting connection, where particles weave transient networks that appear, fracture, and fade.
+> A generative system where points of light form plexus-like networks that appear, break, and fade.
 
 __The Garden__ <span class="lk">[[Video Preview](https://youtu.be/O3RlPe0IDlc)]</span>
-> A generative point-cloud environment that constructs an ever-evolving digital ecosystem of light and motion.
+> A generative point-cloud environment with particle simulation, in which shifts of color and density drive cycles of digital growth and decay, echoing organic ones.
 
 __Reconstruction Series__ <span class="lk">[[Video Preview](https://youtu.be/L4G0k_DmhNU)] [[Video Preview](https://youtu.be/Jz_ASvKmbbw)] [[Video Preview](https://youtu.be/5Dw_YgRYyxM)]</span>
-> Reconstructs real environments (like a forest) into fragmented digital terrains using 3D scanning and point clouds.
+> Rebuilds real subjects as fragmented point clouds: a forest captured by 3D scanning, and bouquets turned into particle fields with blob tracking and noise-driven dispersion.
 
 ## iOS & Mobile Development
 `2026` 
 __iDine__ <span class="lk">[[Video Preview](https://youtube.com/shorts/RWs7RjxzRqs?feature=share)] [[Source Code](https://github.com/katherinechen912/iDine)]</span>
-> An iOS food-ordering app built in SwiftUI, with switchable themes, a bilingual interface, and custom boot animations.
+> An iOS food-ordering app built in SwiftUI, with a global theme manager for switching color schemes, bilingual menus decoded from JSON, a frosted-glass interface, and a custom boot animation.
 
 __Lycan__ <span class="lk">[[Video Preview](https://youtu.be/FbAEFSmrZUQ)] [[Source Code](https://github.com/katherinechen912/Lycan)]</span>
 > An iOS moderator app (SwiftUI) for in-person Werewolf games: phones in the same room discover each other and join one game over MultipeerConnectivity with no server; supports up to 12 players.
 
 __Patient 23__ <span class="lk">[[Video Preview](https://youtu.be/blBuZpgeTR4)] [[Source Code](https://github.com/katherinechen912/Patient-23)]</span>
-> A psychological thriller puzzle game (Swift / SpriteKit) with a complete core gameplay loop, now being ported to Godot.
+> A narrative escape-room game built in Swift and SpriteKit, with five scenes, an inventory with item combination, gyroscope input (Core Motion), and three endings; now being ported to Godot.
 
 ## Games & Web Applications
 `2026`
