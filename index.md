@@ -66,9 +66,9 @@ __Ernst & Young EY wavespace™__ Videographer, Editor, and Designer
 
 > Directed forum and event productions, including the Smart Customer Service Experience Innovation Forum and the China International Import Expo (CIIE).
 
-> Led work in the Metaverse Lab, helping clients explore metaverse and Web3 applications.
+> Led XR design projects for clients.
 
-> [[Forum Video](https://www.youtube.com/watch?v=tYXD7bBrYoo)] [[CIIE Video](https://www.youtube.com/watch?v=14wZR4ljDUU)] [[Metaverse Lab Video](https://www.youtube.com/watch?v=9xlxTSSj10c)]
+> [[Forum Video](https://www.youtube.com/watch?v=tYXD7bBrYoo)] [[CIIE Video](https://www.youtube.com/watch?v=14wZR4ljDUU)] [[XR Video](https://www.youtube.com/watch?v=9xlxTSSj10c)]
 
 `2020–2021`
 __Y-Platform (Multi-channel network)__ Producer
@@ -102,7 +102,7 @@ __Balancing Close-Up Detail and Scene Quality in 3D Gaussian Splatting__
 
 `2024–`
 __Ephemeral Echoes — Embodied Ecological Visualization__
-> Studied how gesture-driven interaction with generative point clouds (Kinect/RealSense) can evoke ecological awareness and reflection on human agency.
+> Studied gesture-driven interaction with generative point clouds captured by depth cameras (Kinect/RealSense).
 
 __Audiovisual Cosmic Journeys — Sound-Driven Generative Performance__
 > Investigated how audio-visual mappings (TouchDesigner, MIDI) shape perceptual focus and affect; developed a testbed for studying mapping grammar and performer agency.
@@ -197,7 +197,7 @@ __Air Guitar / Air Keyboard__ <span class="lk">[[Video Preview](https://youtu.be
 > A performance system using MediaPipe and Unity 3D to translate hand gestures into virtual guitar/Keyboard sounds and visuals.
 
 __Embodied Fields__ <span class="lk">[[Video Preview](https://youtu.be/aey0_m2SF8w)]</span>
-> A live A/V system using MediaPipe full-body tracking to map a performer's motion to sound synthesis and a 3D avatar.
+> A live audiovisual system using MediaPipe full-body tracking to map a performer's motion to sound synthesis and a 3D avatar.
 
 ## Audiovisual Systems
 `2027`
@@ -206,7 +206,7 @@ __Toccata__ Upcoming, February 2027
 
 `2025`
 __Audiovisual Cosmic Journeys__ <span class="lk">[[Video Preview](https://youtu.be/5PhFuaXQtzA)] [[Video Preview](https://youtu.be/ECBigNrOKN8)]</span>
-> An 11-minute real-time A/V performance in TouchDesigner translating MIDI/audio into generative space-inspired visuals.
+> An 11-minute real-time audiovisual performance in TouchDesigner translating MIDI/audio into generative space-inspired visuals.
 
 ## Generative Arts
 `2025`
@@ -228,7 +228,7 @@ __Reconstruction Series__ <span class="lk">[[Video Preview](https://youtu.be/L4G
 ## iOS & Mobile Development
 `2026` 
 __iDine__ <span class="lk">[[Video Preview](https://youtube.com/shorts/RWs7RjxzRqs?feature=share)] [[Source Code](https://github.com/katherinechen912/iDine)]</span>
-> An iOS food-ordering app built in SwiftUI, with switchable themes, English/Chinese localization, and custom boot animations.
+> An iOS food-ordering app built in SwiftUI, with switchable themes, a bilingual interface, and custom boot animations.
 
 __Lycan__ <span class="lk">[[Video Preview](https://youtu.be/FbAEFSmrZUQ)] [[Source Code](https://github.com/katherinechen912/Lycan)]</span>
 > A SwiftUI companion app for in-person Werewolf games. Nearby iPhones and iPads join with a room code, and roles, phases, and votes stay in sync over MultipeerConnectivity, with no server.
